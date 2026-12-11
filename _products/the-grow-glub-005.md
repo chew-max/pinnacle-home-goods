@@ -2,7 +2,7 @@
 layout: product
 
 title: 'Rooted botanical design Tote | canvas plant roots illustration'
-slug: the-grow-club-
+slug: the-grow-club-005
 
 product_id: "TGCR-005"
 

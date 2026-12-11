@@ -25071,8 +25071,8 @@
   "BYA-001": {
     "product_id": "BYA-001",
     "name": "2026 Trucker Cap | Backyard Athletics Chef Hat",
-    "price": 19.99,
-    "price_cents": 1999,
+    "price": 0.01,
+    "price_cents": 1,
     "option_names": [
       "color",
       "size"
@@ -25088,8 +25088,8 @@
     "variant_index": {
       "One size||Dark Navy": {
         "sku": "BYA-001-ONE-SIZE-DARK-NAVY",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 0.01,
+        "price_cents": 1,
         "options": {
           "color": "One size",
           "size": "Dark Navy"
@@ -25100,8 +25100,8 @@
     "variants": [
       {
         "sku": "BYA-001-ONE-SIZE-DARK-NAVY",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 0.01,
+        "price_cents": 1,
         "options": {
           "color": "One size",
           "size": "Dark Navy"
