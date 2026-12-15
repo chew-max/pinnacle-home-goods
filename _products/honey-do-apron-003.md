@@ -16,14 +16,14 @@ collections:
   - accessories
 
 
-image: /assets/images/products/honey-do-apron-003/white-front.jpg
+image: /assets/images/products/honey-do-apron-003/white-front.webp
 
 images:
-  - /assets/images/products/honey-do-apron-003/white-front.jpg
-  - /assets/images/products/honey-do-apron-003/red-front.jpg
-  - /assets/images/products/honey-do-apron-003/black-front.jpg
-  - /assets/images/products/honey-do-apron-003/brown-front.jpg
-  - /assets/images/products/honey-do-apron-003/blue-front.jpg
+  - /assets/images/products/honey-do-apron-003/white-front.webp
+  - /assets/images/products/honey-do-apron-003/red-front.webp
+  - /assets/images/products/honey-do-apron-003/black-front.webp
+  - /assets/images/products/honey-do-apron-003/brown-front.webp
+  - /assets/images/products/honey-do-apron-003/blue-front.webp
 
 
 short_description: >

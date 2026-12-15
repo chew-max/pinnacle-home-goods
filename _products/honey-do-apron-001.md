@@ -15,12 +15,12 @@ collections:
   - accessories
   - best-sellers
 
-image: /assets/images/products/honey-do-apron-001/white-front.jpg
+image: /assets/images/products/honey-do-apron-001/white-front.webp
 
 images:
 images:
-  - /assets/images/products/honey-do-apron-001/white-front.jpg
-  - /assets/images/products/honey-do-apron-001/sahara-front.jpg
+  - /assets/images/products/honey-do-apron-001/white-front.webp
+  - /assets/images/products/honey-do-apron-001/sahara-front.webp
 
 
 

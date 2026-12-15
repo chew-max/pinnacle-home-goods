@@ -15,18 +15,18 @@ collections:
   - mugs
   - best-sellers
 
-image: /assets/images/products/the-grow-club-004/green-front.jpg
+image: /assets/images/products/the-grow-club-004/green-front.webp
 
 images:
-  - /assets/images/products/the-grow-club-004/green-front.jpg
-  - /assets/images/products/the-grow-club-004/green-left.jpg
-  - /assets/images/products/the-grow-club-004/green-back.jpg
-  - /assets/images/products/the-grow-club-004/red-front.jpg
-  - /assets/images/products/the-grow-club-004/red-left.jpg
-  - /assets/images/products/the-grow-club-004/red-back.jpg
-  - /assets/images/products/the-grow-club-004/almond-front.jpg
-  - /assets/images/products/the-grow-club-004/almond-left.jpg
-  - /assets/images/products/the-grow-club-004/almond-back.jpg
+  - /assets/images/products/the-grow-club-004/green-front.webp
+  - /assets/images/products/the-grow-club-004/green-left.webp
+  - /assets/images/products/the-grow-club-004/green-back.webp
+  - /assets/images/products/the-grow-club-004/red-front.webp
+  - /assets/images/products/the-grow-club-004/red-left.webp
+  - /assets/images/products/the-grow-club-004/red-back.webp
+  - /assets/images/products/the-grow-club-004/almond-front.webp
+  - /assets/images/products/the-grow-club-004/almond-left.webp
+  - /assets/images/products/the-grow-club-004/almond-back.webp
 
 
 short_description: >

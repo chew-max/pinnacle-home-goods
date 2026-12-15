@@ -9,7 +9,7 @@ description: "Practical home goods, apparel, and everyday essentials with person
 url: "https://pinnacle-home-goods.mthpinnacle.store"
 baseurl: ""
 
-logo: "/assets/images/logo.png"
+logo: "/assets/images/logo.webp"
 
 markdown: kramdown
 permalink: pretty

@@ -16,21 +16,21 @@ collections:
   - shirts
   - best-sellers
 
-image: /assets/images/products/honey-do-hero-012/green-front.jpg
+image: /assets/images/products/honey-do-hero-012/green-front.webp
 
 images:
-  - /assets/images/products/honey-do-hero-012/white-front.jpg
-  - /assets/images/products/honey-do-hero-012/white-back.jpg
-  - /assets/images/products/honey-do-hero-012/grey-front.jpg
-  - /assets/images/products/honey-do-hero-012/grey-back.jpg
-  - /assets/images/products/honey-do-hero-012/green-front.jpg
-  - /assets/images/products/honey-do-hero-012/green-back.jpg
-  - /assets/images/products/honey-do-hero-012/graphite-front.jpg
-  - /assets/images/products/honey-do-hero-012/graphite-back.jpg
-  - /assets/images/products/honey-do-hero-012/black-front.jpg
-  - /assets/images/products/honey-do-hero-012/black-back.jpg
-  - /assets/images/products/honey-do-hero-012/green-front.jpg
-  - /assets/images/products/honey-do-hero-012/green-back.jpg
+  - /assets/images/products/honey-do-hero-012/white-front.webp
+  - /assets/images/products/shared/grayscale-white-back-996a35f80087.webp
+  - /assets/images/products/honey-do-hero-012/grey-front.webp
+  - /assets/images/products/shared/grayscale-grey-back-94a0fc98d866.webp
+  - /assets/images/products/honey-do-hero-012/green-front.webp
+  - /assets/images/products/shared/grayscale-green-back-03144975eabc.webp
+  - /assets/images/products/honey-do-hero-012/graphite-front.webp
+  - /assets/images/products/shared/grayscale-graphite-back-00dc85e9738b.webp
+  - /assets/images/products/honey-do-hero-012/black-front.webp
+  - /assets/images/products/shared/black-back-f96ea32404e6.webp
+  - /assets/images/products/honey-do-hero-012/green-front.webp
+  - /assets/images/products/shared/grayscale-green-back-03144975eabc.webp
 
 
 short_description: >

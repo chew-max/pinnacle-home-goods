@@ -15,15 +15,15 @@ collections:
   - tumblers
   - best-sellers
 
-image: /assets/images/products/honey-do-tblr-001/shdm-front.jpg
+image: /assets/images/products/honey-do-tblr-001/shdm-front.webp
 
 images:
-  - /assets/images/products/honey-do-tblr-001/shdm-front.jpg
-  - /assets/images/products/honey-do-tblr-001/shdm-back.jpg
-  - /assets/images/products/honey-do-tblr-001/shdm-full.jpg
-  - /assets/images/products/honey-do-tblr-001/project-h-front.jpg
-  - /assets/images/products/honey-do-tblr-001/project-h-back.jpg
-  - /assets/images/products/honey-do-tblr-001/project-h-full.jpg
+  - /assets/images/products/honey-do-tblr-001/shdm-front.webp
+  - /assets/images/products/honey-do-tblr-001/shdm-back.webp
+  - /assets/images/products/honey-do-tblr-001/shdm-full.webp
+  - /assets/images/products/honey-do-tblr-001/project-h-front.webp
+  - /assets/images/products/honey-do-tblr-001/project-h-back.webp
+  - /assets/images/products/honey-do-tblr-001/project-h-full.webp
 
 
 

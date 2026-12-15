@@ -65,7 +65,7 @@ description: Discover Pinnacle Home Goods — practical, wearable, and giftable 
       <div class="about-story__image">
 
         <img
-          src="{{ '/assets/images/about/honey-do-hero.png' | relative_url }}"
+          src="{{ '/assets/images/shared/honey-do-hero-3244420fc3e7.webp' | relative_url }}"
           alt="The Honey-Do Hero Collection"
           loading="lazy"
         >

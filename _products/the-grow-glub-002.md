@@ -15,16 +15,16 @@ collections:
   - shirts
   - best-sellers 
 
-image: /assets/images/products/the-grow-club-002/brown-front.jpg
+image: /assets/images/products/the-grow-club-002/brown-front.webp
 
 images:
-  - /assets/images/products/the-grow-club-002/brown-front.jpg
-  - /assets/images/products/the-grow-club-002/brown-context.jpg
-  - /assets/images/products/the-grow-club-002/clay-front.jpg
-  - /assets/images/products/the-grow-club-002/clay-context.jpg
-  - /assets/images/products/the-grow-club-002/grey-front.jpg
-  - /assets/images/products/the-grow-club-002/stone-front.jpg
-  - /assets/images/products/the-grow-club-002/tan-front.jpg
+  - /assets/images/products/the-grow-club-002/brown-front.webp
+  - /assets/images/products/the-grow-club-002/brown-context.webp
+  - /assets/images/products/the-grow-club-002/clay-front.webp
+  - /assets/images/products/the-grow-club-002/clay-context.webp
+  - /assets/images/products/the-grow-club-002/grey-front.webp
+  - /assets/images/products/the-grow-club-002/stone-front.webp
+  - /assets/images/products/the-grow-club-002/tan-front.webp
 
 short_description: >
   Celebrate your love for gardening with The Garden Club

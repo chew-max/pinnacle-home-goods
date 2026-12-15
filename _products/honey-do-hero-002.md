@@ -16,18 +16,18 @@ collections:
   - shirts
   - best-sellers
 
-image: /assets/images/products/honey-do-hero-002/grayscale-white-front.jpg
+image: /assets/images/products/honey-do-hero-002/grayscale-white-front.webp
 
 images:
-  - /assets/images/products/honey-do-hero-002/grayscale-white-front.jpg
-  - /assets/images/products/honey-do-hero-002/grayscale-white-tag.jpg
-  - /assets/images/products/honey-do-hero-002/grayscale-white-back.jpg
-  - /assets/images/products/honey-do-hero-002/grayscale-green-front.jpg
-  - /assets/images/products/honey-do-hero-002/grayscale-green-back.jpg
-  - /assets/images/products/honey-do-hero-002/grayscale-grey-front.jpg
-  - /assets/images/products/honey-do-hero-002/grayscale-grey-back.jpg  
-  - /assets/images/products/honey-do-hero-002/grayscale-graphite-front.jpg
-  - /assets/images/products/honey-do-hero-002/grayscale-graphite-back.jpg  
+  - /assets/images/products/honey-do-hero-002/grayscale-white-front.webp
+  - /assets/images/products/honey-do-hero-002/grayscale-white-tag.webp
+  - /assets/images/products/shared/grayscale-white-back-996a35f80087.webp
+  - /assets/images/products/honey-do-hero-002/grayscale-green-front.webp
+  - /assets/images/products/shared/grayscale-green-back-03144975eabc.webp
+  - /assets/images/products/honey-do-hero-002/grayscale-grey-front.webp
+  - /assets/images/products/shared/grayscale-grey-back-94a0fc98d866.webp
+  - /assets/images/products/honey-do-hero-002/grayscale-graphite-front.webp
+  - /assets/images/products/shared/grayscale-graphite-back-00dc85e9738b.webp
 
 short_description: >
   For the professional amateur who somehow became

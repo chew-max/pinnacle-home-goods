@@ -15,27 +15,27 @@ collections:
   - shirts
   - best-sellers
 
-image: /assets/images/products/honey-do-hero-015/ivory-front.jpg
+image: /assets/images/products/honey-do-hero-015/ivory-front.webp
 
 images:
-  - /assets/images/products/honey-do-hero-015/ivory-front.jpg
-  - /assets/images/products/honey-do-hero-015/ivory-back.jpg
-  - /assets/images/products/honey-do-hero-015/white-front.jpg
-  - /assets/images/products/honey-do-hero-015/white-back.jpg
-  - /assets/images/products/honey-do-hero-015/spruce-front.jpg
-  - /assets/images/products/honey-do-hero-015/spruce-back.jpg
-  - /assets/images/products/honey-do-hero-015/reef-front.jpg
-  - /assets/images/products/honey-do-hero-015/reef-back.jpg
-  - /assets/images/products/honey-do-hero-015/pepper-front.jpg
-  - /assets/images/products/honey-do-hero-015/pepper-back.jpg
-  - /assets/images/products/honey-do-hero-015/mustard-front.jpg
-  - /assets/images/products/honey-do-hero-015/mustard-back.jpg
-  - /assets/images/products/honey-do-hero-015/khaki-front.jpg
-  - /assets/images/products/honey-do-hero-015/khaki-back.jpg
-  - /assets/images/products/honey-do-hero-015/ivory-front.jpg
-  - /assets/images/products/honey-do-hero-015/ivory-back.jpg  
-  - /assets/images/products/honey-do-hero-015/espresso-front.jpg
-  - /assets/images/products/honey-do-hero-015/espresso-back.jpg 
+  - /assets/images/products/honey-do-hero-015/ivory-front.webp
+  - /assets/images/products/shared/ivory-back-4bf267ef2bf8.webp
+  - /assets/images/products/honey-do-hero-015/white-front.webp
+  - /assets/images/products/shared/back-e4fc98304f12.webp
+  - /assets/images/products/honey-do-hero-015/spruce-front.webp
+  - /assets/images/products/shared/spruce-back-4ca0ba11c2ca.webp
+  - /assets/images/products/honey-do-hero-015/reef-front.webp
+  - /assets/images/products/shared/reef-back-795590023c43.webp
+  - /assets/images/products/honey-do-hero-015/pepper-front.webp
+  - /assets/images/products/shared/pepper-back-212f6ad9355a.webp
+  - /assets/images/products/honey-do-hero-015/mustard-front.webp
+  - /assets/images/products/shared/mustard-back-2715e6e62108.webp
+  - /assets/images/products/honey-do-hero-015/khaki-front.webp
+  - /assets/images/products/shared/khaki-back-8a1c9b54c8cf.webp
+  - /assets/images/products/honey-do-hero-015/ivory-front.webp
+  - /assets/images/products/shared/ivory-back-4bf267ef2bf8.webp
+  - /assets/images/products/honey-do-hero-015/espresso-front.webp
+  - /assets/images/products/shared/espresso-back-9a95f860552d.webp
 
 
 short_description: >

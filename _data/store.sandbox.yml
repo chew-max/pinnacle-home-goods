@@ -1,7 +1,7 @@
 ﻿brand:
   name: "Pinnacle Home Goods"
   tagline: "Home goods with personality."
-  logo: "/assets/images/logo.png"
+  logo: "/assets/images/logo.webp"
 
 theme:
   primary: "#111D27"
@@ -53,44 +53,44 @@ collections:
     navigation_group: featured
     title: "Honey-Do Hero Collections"
     description: "For the projects, the punch lists, and the people who somehow became the household expert."
-    image: "/assets/images/home/hero.png"
+    image: "/assets/images/shared/hero-honey-d319c537d4a1.webp"
     
   - handle: backyard
     navigation_group: featured
     title: "Backyard & Beyond Collections"
     description: "Made for Life Outside. From the backyard to wherever the weekend takes you."
-    image: "/assets/images/collections/smoke-club-promo.png"
+    image: "/assets/images/collections/smoke-club-promo.webp"
   
   - handle: shirts
     title: "Shirts"
     description: "Everyday tees and apparel."
-    image: "/assets/images/home/hero.png"
+    image: "/assets/images/shared/hero-honey-d319c537d4a1.webp"
   
   - handle: mugs
     title: "Mugs"
     description: "Everyday equipment for your Honey-do list."
-    image: "/assets/images/home/hero.png"
+    image: "/assets/images/shared/hero-honey-d319c537d4a1.webp"
   
   - handle: hats
     title: "Hats"
     description: "Everyday equipment for your Honey-do list."
-    image: "/assets/images/home/hero.png"
+    image: "/assets/images/shared/hero-honey-d319c537d4a1.webp"
     
   - handle: tumblers
     title: "Tumblers"
     description: "Everyday equipment for your Honey-do list."
-    image: "/assets/images/home/hero.png"
+    image: "/assets/images/shared/hero-honey-d319c537d4a1.webp"
 
 
   - handle: accessories
     title: "Accessories"
     description: "Customer favorites from across the collection."
-    image: "/assets/images/home/hero.png"
+    image: "/assets/images/shared/hero-honey-d319c537d4a1.webp"
     
   - handle: best-sellers
     title: "Best Sellers"
     description: "Customer favorites from across the collection."
-    image: "/assets/images/home/hero.png"
+    image: "/assets/images/shared/hero-honey-d319c537d4a1.webp"
 
 homepage:
   hero:
@@ -99,7 +99,7 @@ homepage:
     text: "Useful, wearable, giftable, and made for everyday life."
     button_label: "Shop All"
     button_url: "/shop/"
-    image: "/assets/images/home/pinnacle-home-goods-vhs-poster.jpg"
+    image: "/assets/images/home/pinnacle-home-goods-vhs-poster.webp"
 
   featured:
     eyebrow: "HONEY DO HERO COLLECTION"
@@ -112,7 +112,7 @@ homepage:
     text: "GOOD FOOD. GOOD SMOKE. GOOD COMPANY."
     button_label: "Shop All"
     button_url: "/collections/?collection=backyard"
-    image: "/assets/images/home/promo2.png"
+    image: "/assets/images/home/promo2.webp"
 
   benefits:
     - title: "Free Shipping"

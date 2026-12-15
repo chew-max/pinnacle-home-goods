@@ -15,13 +15,13 @@ collections:
   - accessories
   - best-sellers
 
-image: /assets/images/products/honey-do-mat-001/front.jpg
+image: /assets/images/products/honey-do-mat-001/front.webp
 
 images:
-  - /assets/images/products/honey-do-mat-001/front.jpg
-  - /assets/images/products/honey-do-mat-001/back.jpg
-  - /assets/images/products/honey-do-mat-001/context.jpg
-  - /assets/images/products/honey-do-mat-001/close.jpg
+  - /assets/images/products/honey-do-mat-001/front.webp
+  - /assets/images/products/honey-do-mat-001/back.webp
+  - /assets/images/products/honey-do-mat-001/context.webp
+  - /assets/images/products/honey-do-mat-001/close.webp
 
 
 

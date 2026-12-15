@@ -15,33 +15,33 @@ collections:
   - shirts
   - best-sellers
 
-image: /assets/images/products/honey-do-hero-001/front.jpg
+image: /assets/images/products/honey-do-hero-001/front.webp
 
 images:
-  - /assets/images/products/honey-do-hero-001/front.jpg
-  - /assets/images/products/honey-do-hero-001/back.jpg
-  - /assets/images/products/honey-do-hero-001/white-folded2.jpg
-  - /assets/images/products/honey-do-hero-001/black-front.jpg
-  - /assets/images/products/honey-do-hero-001/black-back.jpg
-  - /assets/images/products/honey-do-hero-001/spruce-front.jpg
-  - /assets/images/products/honey-do-hero-001/brick-front.jpg
-  - /assets/images/products/honey-do-hero-001/salmon-front.jpg
-  - /assets/images/products/honey-do-hero-001/espresso-front.jpg
-  - /assets/images/products/honey-do-hero-001/graphite-front.jpg
-  - /assets/images/products/honey-do-hero-001/graphite-back.jpg
-  - /assets/images/products/honey-do-hero-001/hemp-front.jpg
-  - /assets/images/products/honey-do-hero-001/island-front.jpg
-  - /assets/images/products/honey-do-hero-001/ivory-front.jpg
-  - /assets/images/products/honey-do-hero-001/khaki-front.jpg
-  - /assets/images/products/honey-do-hero-001/orange-front.jpg
-  - /assets/images/products/honey-do-hero-001/mustard-front.jpg
-  - /assets/images/products/honey-do-hero-001/navy-front.jpg
-  - /assets/images/products/honey-do-hero-001/paprika-front.jpg
-  - /assets/images/products/honey-do-hero-001/pepper-front.jpg
-  - /assets/images/products/honey-do-hero-001/pepper-back.jpg
-  - /assets/images/products/honey-do-hero-001/sage-front.jpg
-  - /assets/images/products/honey-do-hero-001/navy2-front.jpg
-  - /assets/images/products/honey-do-hero-001/promo-image.png
+  - /assets/images/products/honey-do-hero-001/front.webp
+  - /assets/images/products/shared/back-e4fc98304f12.webp
+  - /assets/images/products/honey-do-hero-001/white-folded2.webp
+  - /assets/images/products/honey-do-hero-001/black-front.webp
+  - /assets/images/products/shared/black-back-1652fd809b05.webp
+  - /assets/images/products/honey-do-hero-001/spruce-front.webp
+  - /assets/images/products/honey-do-hero-001/brick-front.webp
+  - /assets/images/products/honey-do-hero-001/salmon-front.webp
+  - /assets/images/products/honey-do-hero-001/espresso-front.webp
+  - /assets/images/products/honey-do-hero-001/graphite-front.webp
+  - /assets/images/products/shared/graphite-back-6d82ed2ca69f.webp
+  - /assets/images/products/honey-do-hero-001/hemp-front.webp
+  - /assets/images/products/honey-do-hero-001/island-front.webp
+  - /assets/images/products/honey-do-hero-001/ivory-front.webp
+  - /assets/images/products/honey-do-hero-001/khaki-front.webp
+  - /assets/images/products/honey-do-hero-001/orange-front.webp
+  - /assets/images/products/honey-do-hero-001/mustard-front.webp
+  - /assets/images/products/honey-do-hero-001/navy-front.webp
+  - /assets/images/products/honey-do-hero-001/paprika-front.webp
+  - /assets/images/products/honey-do-hero-001/pepper-front.webp
+  - /assets/images/products/shared/pepper-back-212f6ad9355a.webp
+  - /assets/images/products/honey-do-hero-001/sage-front.webp
+  - /assets/images/products/honey-do-hero-001/navy2-front.webp
+  - /assets/images/products/honey-do-hero-001/promo-image.webp
 
 
 short_description: >

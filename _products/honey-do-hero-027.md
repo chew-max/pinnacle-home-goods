@@ -15,25 +15,25 @@ collections:
   - shirts
 
 
-image: /assets/images/products/honey-do-hero-027/paprika-front.jpg
+image: /assets/images/products/honey-do-hero-027/paprika-front.webp
 
 images:
-  - /assets/images/products/honey-do-hero-027/sandstone-front.jpg
-  - /assets/images/products/honey-do-hero-027/sandstone-back.jpg
-  - /assets/images/products/honey-do-hero-027/pepper-front.jpg
-  - /assets/images/products/honey-do-hero-027/pepper-back.jpg
-  - /assets/images/products/honey-do-hero-027/paprika-front.jpg
-  - /assets/images/products/honey-do-hero-027/paprika-back.jpg
-  - /assets/images/products/honey-do-hero-027/grey-front.jpg
-  - /assets/images/products/honey-do-hero-027/grey-back.jpg
-  - /assets/images/products/honey-do-hero-027/graphite-front.jpg
-  - /assets/images/products/honey-do-hero-027/graphite-back.jpg   
-  - /assets/images/products/honey-do-hero-027/sage-front.jpg
-  - /assets/images/products/honey-do-hero-027/sage-back.jpg     
-  - /assets/images/products/honey-do-hero-027/hemp-front.jpg
-  - /assets/images/products/honey-do-hero-027/hemp-back.jpg     
-  - /assets/images/products/honey-do-hero-027/black-front.jpg
-  - /assets/images/products/honey-do-hero-027/black-back.jpg     
+  - /assets/images/products/honey-do-hero-027/sandstone-front.webp
+  - /assets/images/products/shared/sandstone-back-06f98729c647.webp
+  - /assets/images/products/honey-do-hero-027/pepper-front.webp
+  - /assets/images/products/shared/pepper-back-9a030b514123.webp
+  - /assets/images/products/honey-do-hero-027/paprika-front.webp
+  - /assets/images/products/shared/paprika-back-6bb487abe5b5.webp
+  - /assets/images/products/honey-do-hero-027/grey-front.webp
+  - /assets/images/products/shared/grey-back-2f62bbf83043.webp
+  - /assets/images/products/honey-do-hero-027/graphite-front.webp
+  - /assets/images/products/shared/graphite-back-6d82ed2ca69f.webp
+  - /assets/images/products/honey-do-hero-027/sage-front.webp
+  - /assets/images/products/shared/sage-back-528971b8213d.webp
+  - /assets/images/products/honey-do-hero-027/hemp-front.webp
+  - /assets/images/products/shared/hemp-back-e22bc5a4c417.webp
+  - /assets/images/products/honey-do-hero-027/black-front.webp
+  - /assets/images/products/shared/black-back-1652fd809b05.webp
 
 
 

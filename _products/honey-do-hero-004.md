@@ -16,22 +16,22 @@ collections:
   - shirts
   - best-sellers
 
-image: /assets/images/products/honey-do-hero-004/grey-front.jpg
+image: /assets/images/products/honey-do-hero-004/grey-front.webp
 
 images:
-  - /assets/images/products/honey-do-hero-004/white-front.jpg
-  - /assets/images/products/honey-do-hero-004/white-back.jpg
-  - /assets/images/products/honey-do-hero-004/white-tag.jpg
-  - /assets/images/products/honey-do-hero-004/heather-front.jpg
-  - /assets/images/products/honey-do-hero-004/heather-back.jpg  
-  - /assets/images/products/honey-do-hero-004/grey-front.jpg
-  - /assets/images/products/honey-do-hero-004/heather-back.jpg
-  - /assets/images/products/honey-do-hero-004/green-front.jpg
-  - /assets/images/products/honey-do-hero-004/green-back.jpg
-  - /assets/images/products/honey-do-hero-004/graphite-front.jpg
-  - /assets/images/products/honey-do-hero-004/graphite-back.jpg
-  - /assets/images/products/honey-do-hero-004/black-front.jpg
-  - /assets/images/products/honey-do-hero-004/black-back.jpg
+  - /assets/images/products/honey-do-hero-004/white-front.webp
+  - /assets/images/products/shared/white-back-05d6cfb2bb53.webp
+  - /assets/images/products/honey-do-hero-004/white-tag.webp
+  - /assets/images/products/honey-do-hero-004/heather-front.webp
+  - /assets/images/products/shared/heather-back-f85555129a56.webp
+  - /assets/images/products/honey-do-hero-004/grey-front.webp
+  - /assets/images/products/shared/grey-back-57939ff1340a.webp
+  - /assets/images/products/honey-do-hero-004/green-front.webp
+  - /assets/images/products/shared/green-back-060593f1be6c.webp
+  - /assets/images/products/honey-do-hero-004/graphite-front.webp
+  - /assets/images/products/shared/graphite-back-f1eba1cfcba5.webp
+  - /assets/images/products/honey-do-hero-004/black-front.webp
+  - /assets/images/products/shared/black-back-f96ea32404e6.webp
 
 
 short_description: >

@@ -14,23 +14,23 @@ collections:
   - honey-do
   - shirts
 
-image: /assets/images/products/honey-do-hero-020/sport-grey-front.jpg
+image: /assets/images/products/shared/sport-grey-front-8b15eb352046.webp
 
 images:
-  - /assets/images/products/honey-do-hero-020/white-front.jpg
-  - /assets/images/products/honey-do-hero-020/white-back.jpg
-  - /assets/images/products/honey-do-hero-020/black-front.jpg
-  - /assets/images/products/honey-do-hero-020/black-back.jpg
-  - /assets/images/products/honey-do-hero-020/grey-front.jpg
-  - /assets/images/products/honey-do-hero-020/grey-back.jpg
-  - /assets/images/products/honey-do-hero-020/green-front.jpg
-  - /assets/images/products/honey-do-hero-020/green-back.jpg
-  - /assets/images/products/honey-do-hero-020/graphite-front.jpg
-  - /assets/images/products/honey-do-hero-020/graphite-back.jpg
-  - /assets/images/products/honey-do-hero-020/sport-grey-front.jpg
-  - /assets/images/products/honey-do-hero-020/sport-grey-back.jpg
-  - /assets/images/products/honey-do-hero-020/heather-front.jpg
-  - /assets/images/products/honey-do-hero-017/heather-back.jpg    
+  - /assets/images/products/shared/white-front-413dc6447100.webp
+  - /assets/images/products/shared/white-back-05d6cfb2bb53.webp
+  - /assets/images/products/shared/black-front-1741e1e1df48.webp
+  - /assets/images/products/shared/black-back-f96ea32404e6.webp
+  - /assets/images/products/shared/grey-front-cec0a4c1de5a.webp
+  - /assets/images/products/shared/grey-back-654722b7bdba.webp
+  - /assets/images/products/shared/green-front-56bebf61b839.webp
+  - /assets/images/products/shared/green-back-060593f1be6c.webp
+  - /assets/images/products/shared/graphite-front-77a9163653b8.webp
+  - /assets/images/products/shared/graphite-back-f1eba1cfcba5.webp
+  - /assets/images/products/shared/sport-grey-front-8b15eb352046.webp
+  - /assets/images/products/shared/grey-back-57939ff1340a.webp
+  - /assets/images/products/shared/heather-front-8e772c7ae8cd.webp
+  - /assets/images/products/shared/heather-back-f85555129a56.webp
 
 
 short_description: >

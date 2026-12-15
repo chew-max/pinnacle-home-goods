@@ -15,12 +15,12 @@ collections:
   - shirts
   - best-sellers
 
-image: /assets/images/products/backyard-beyond-001/white-front.jpg
+image: /assets/images/products/backyard-beyond-001/white-front.webp
 
 images:
-  - /assets/images/products/backyard-beyond-001/white-front.jpg
-  - /assets/images/products/backyard-beyond-001/white-front2.jpg
-  - /assets/images/products/backyard-beyond-001/white-back.jpg
+  - /assets/images/products/backyard-beyond-001/white-front.webp
+  - /assets/images/products/backyard-beyond-001/white-front2.webp
+  - /assets/images/products/backyard-beyond-001/white-back.webp
 
 short_description: >
   A little smoke, a little humor, and a whole lot of

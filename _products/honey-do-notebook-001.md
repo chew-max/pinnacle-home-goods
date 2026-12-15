@@ -15,14 +15,14 @@ collections:
   - accessories
   - best-sellers
 
-image: /assets/images/products/honey-do-notebook-001/orange-front.jpg
+image: /assets/images/products/honey-do-notebook-001/orange-front.webp
 
 images:
-  - /assets/images/products/honey-do-notebook-001/orange-back.jpg
-  - /assets/images/products/honey-do-notebook-001/black-front.jpg
-  - /assets/images/products/honey-do-notebook-001/red-front.jpg
-  - /assets/images/products/honey-do-notebook-001/yellow-front.jpg
-  - /assets/images/products/honey-do-notebook-001/green-front.jpg
+  - /assets/images/products/honey-do-notebook-001/orange-back.webp
+  - /assets/images/products/honey-do-notebook-001/black-front.webp
+  - /assets/images/products/honey-do-notebook-001/red-front.webp
+  - /assets/images/products/honey-do-notebook-001/yellow-front.webp
+  - /assets/images/products/honey-do-notebook-001/green-front.webp
 
 
 

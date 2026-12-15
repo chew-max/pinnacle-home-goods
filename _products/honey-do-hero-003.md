@@ -15,23 +15,23 @@ collections:
   - shirts
   - best-sellers
 
-image: /assets/images/products/honey-do-hero-003/white-back.jpg
+image: /assets/images/products/shared/white-back-7345655a4505.webp
 
 images:
-  - /assets/images/products/honey-do-hero-003/white-front.jpg
-  - /assets/images/products/honey-do-hero-003/white-back.jpg
-  - /assets/images/products/honey-do-hero-003/spruce-front.jpg
-  - /assets/images/products/honey-do-hero-003/spruce-back.jpg
-  - /assets/images/products/honey-do-hero-003/pepper-front.jpg
-  - /assets/images/products/honey-do-hero-003/pepper-back.jpg  
-  - /assets/images/products/honey-do-hero-003/paprika-front.jpg
-  - /assets/images/products/honey-do-hero-003/paprika-back.jpg
-  - /assets/images/products/honey-do-hero-003/paprika-fold.jpg
-  - /assets/images/products/honey-do-hero-003/ivory-front.jpg
-  - /assets/images/products/honey-do-hero-003/ivory-back.jpg
-  - /assets/images/products/honey-do-hero-003/granite-front.jpg
-  - /assets/images/products/honey-do-hero-003/granite-back.jpg
-  - /assets/images/products/honey-do-hero-003/promo-image.png
+  - /assets/images/products/honey-do-hero-003/white-front.webp
+  - /assets/images/products/shared/white-back-7345655a4505.webp
+  - /assets/images/products/honey-do-hero-003/spruce-front.webp
+  - /assets/images/products/shared/spruce-back-4ca0ba11c2ca.webp
+  - /assets/images/products/honey-do-hero-003/pepper-front.webp
+  - /assets/images/products/shared/pepper-back-9a030b514123.webp
+  - /assets/images/products/honey-do-hero-003/paprika-front.webp
+  - /assets/images/products/shared/paprika-back-6bb487abe5b5.webp
+  - /assets/images/products/honey-do-hero-003/paprika-fold.webp
+  - /assets/images/products/honey-do-hero-003/ivory-front.webp
+  - /assets/images/products/shared/ivory-back-4bf267ef2bf8.webp
+  - /assets/images/products/honey-do-hero-003/granite-front.webp
+  - /assets/images/products/shared/granite-back-fb4df80edd00.webp
+  - /assets/images/products/honey-do-hero-003/promo-image.webp
   
 
 short_description: >

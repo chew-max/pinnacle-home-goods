@@ -15,15 +15,15 @@ collections:
   - shirts
   - best-sellers
 
-image: /assets/images/products/backyard-athletics-002/white-back.jpg
+image: /assets/images/products/backyard-athletics-002/white-back.webp
 
 images:
-  - /assets/images/products/backyard-athletics-002/blue-back.jpg
-  - /assets/images/products/backyard-athletics-002/blue-front.jpg
-  - /assets/images/products/backyard-athletics-002/white-front.jpg
-  - /assets/images/products/backyard-athletics-002/white-back.jpg
-  - /assets/images/products/backyard-athletics-002/citron-front.jpg
-  - /assets/images/products/backyard-athletics-002/citron-back.jpg
+  - /assets/images/products/backyard-athletics-002/blue-back.webp
+  - /assets/images/products/backyard-athletics-002/blue-front.webp
+  - /assets/images/products/backyard-athletics-002/white-front.webp
+  - /assets/images/products/backyard-athletics-002/white-back.webp
+  - /assets/images/products/backyard-athletics-002/citron-front.webp
+  - /assets/images/products/backyard-athletics-002/citron-back.webp
 
 
 

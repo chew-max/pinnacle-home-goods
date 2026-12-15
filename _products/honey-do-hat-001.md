@@ -15,15 +15,15 @@ collections:
 
 
 
-image: /assets/images/products/honey-do-hat-001/front.jpg
+image: /assets/images/products/honey-do-hat-001/front.webp
 
 images:
-  - /assets/images/products/honey-do-hat-001/front.jpg
-  - /assets/images/products/honey-do-hat-001/back.jpg
-  - /assets/images/products/honey-do-hat-001/left2.jpg
-  - /assets/images/products/honey-do-hat-001/front2.jpg
-  - /assets/images/products/honey-do-hat-001/back2.jpg
-  - /assets/images/products/honey-do-hat-001/left2.jpg
+  - /assets/images/products/honey-do-hat-001/front.webp
+  - /assets/images/products/honey-do-hat-001/back.webp
+  - /assets/images/products/honey-do-hat-001/left2.webp
+  - /assets/images/products/honey-do-hat-001/front2.webp
+  - /assets/images/products/honey-do-hat-001/back2.webp
+  - /assets/images/products/honey-do-hat-001/left2.webp
 
 
 

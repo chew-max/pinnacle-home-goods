@@ -16,23 +16,23 @@ collections:
   - shirts
   - best-sellers
 
-image: /assets/images/products/honey-do-hero-006/graphite-front.jpg
+image: /assets/images/products/honey-do-hero-006/graphite-front.webp
 
 images:
-  - /assets/images/products/honey-do-hero-006/white-front.jpg
-  - /assets/images/products/honey-do-hero-006/white-back.jpg
-  - /assets/images/products/honey-do-hero-006/heather-front.jpg
-  - /assets/images/products/honey-do-hero-006/heather-back.jpg  
-  - /assets/images/products/honey-do-hero-006/grey-front.jpg
-  - /assets/images/products/honey-do-hero-006/grey-back.jpg
-  - /assets/images/products/honey-do-hero-006/green-front.jpg
-  - /assets/images/products/honey-do-hero-006/green-back.jpg
-  - /assets/images/products/honey-do-hero-006/dark-heather-front.jpg
-  - /assets/images/products/honey-do-hero-006/dark-heather-back.jpg
-  - /assets/images/products/honey-do-hero-006/graphite-front.jpg
-  - /assets/images/products/honey-do-hero-006/graphite-back.jpg
-  - /assets/images/products/honey-do-hero-006/black-front.jpg
-  - /assets/images/products/honey-do-hero-006/black-back.jpg  
+  - /assets/images/products/honey-do-hero-006/white-front.webp
+  - /assets/images/products/shared/white-back-05d6cfb2bb53.webp
+  - /assets/images/products/honey-do-hero-006/heather-front.webp
+  - /assets/images/products/shared/heather-back-f85555129a56.webp
+  - /assets/images/products/honey-do-hero-006/grey-front.webp
+  - /assets/images/products/shared/grey-back-57939ff1340a.webp
+  - /assets/images/products/honey-do-hero-006/green-front.webp
+  - /assets/images/products/shared/green-back-060593f1be6c.webp
+  - /assets/images/products/honey-do-hero-006/dark-heather-front.webp
+  - /assets/images/products/shared/dark-heather-back-50f8cb1e60dd.webp
+  - /assets/images/products/honey-do-hero-006/graphite-front.webp
+  - /assets/images/products/shared/graphite-back-f1eba1cfcba5.webp
+  - /assets/images/products/honey-do-hero-006/black-front.webp
+  - /assets/images/products/shared/black-back-f96ea32404e6.webp
 
 
 short_description: >

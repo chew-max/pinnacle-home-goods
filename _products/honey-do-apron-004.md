@@ -17,13 +17,13 @@ collections:
 
 
 
-image: /assets/images/products/honey-do-apron-004/red-front.jpg
+image: /assets/images/products/honey-do-apron-004/red-front.webp
 
 images:
-  - /assets/images/products/honey-do-apron-004/white-front.jpg
-  - /assets/images/products/honey-do-apron-004/red-front.jpg
-  - /assets/images/products/honey-do-apron-004/black-front.jpg
-  - /assets/images/products/honey-do-apron-004/blue-front.jpg
+  - /assets/images/products/honey-do-apron-004/white-front.webp
+  - /assets/images/products/honey-do-apron-004/red-front.webp
+  - /assets/images/products/honey-do-apron-004/black-front.webp
+  - /assets/images/products/honey-do-apron-004/blue-front.webp
 
 short_description: >
   Good food, good smoke, and good company. Featuring the

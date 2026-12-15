@@ -15,11 +15,11 @@ collections:
   - shirts
   - best-sellers
 
-image: /assets/images/products/backyard-beyond-002/black-back.jpg
+image: /assets/images/products/backyard-beyond-002/black-back.webp
 
 images:
-  - /assets/images/products/backyard-beyond-002/black-front.jpg
-  - /assets/images/products/backyard-beyond-002/black-back.jpg
+  - /assets/images/products/backyard-beyond-002/black-front.webp
+  - /assets/images/products/backyard-beyond-002/black-back.webp
 
 
 short_description: >

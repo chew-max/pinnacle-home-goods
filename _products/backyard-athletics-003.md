@@ -15,13 +15,13 @@ collections:
   - hats
   - best-sellers
 
-image: /assets/images/products/backyard-athletics-003/front.jpg
+image: /assets/images/products/backyard-athletics-003/front.webp
 
 images:
-  - /assets/images/products/backyard-athletics-003/front.jpg
-  - /assets/images/products/backyard-athletics-003/back.jpg
-  - /assets/images/products/backyard-athletics-003/side.jpg
-  - /assets/images/products/backyard-athletics-003/context.jpg
+  - /assets/images/products/backyard-athletics-003/front.webp
+  - /assets/images/products/backyard-athletics-003/back.webp
+  - /assets/images/products/backyard-athletics-003/side.webp
+  - /assets/images/products/backyard-athletics-003/context.webp
 
 short_description: >
   Bring personality to the pickleball court with the

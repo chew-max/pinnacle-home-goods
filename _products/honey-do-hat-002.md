@@ -15,13 +15,13 @@ collections:
   - hats
   - best-sellers
 
-image: /assets/images/products/honey-do-hat-002/white-front.jpg
+image: /assets/images/products/honey-do-hat-002/white-front.webp
 
 images:
-  - /assets/images/products/honey-do-hat-002/white-front.jpg
-  - /assets/images/products/honey-do-hat-002/black-khaki-front.jpg
-  - /assets/images/products/honey-do-hat-002/khaki-black-front.jpg
-  - /assets/images/products/honey-do-hat-002/khaki-green-front.jpg
+  - /assets/images/products/honey-do-hat-002/white-front.webp
+  - /assets/images/products/honey-do-hat-002/black-khaki-front.webp
+  - /assets/images/products/honey-do-hat-002/khaki-black-front.webp
+  - /assets/images/products/honey-do-hat-002/khaki-green-front.webp
 
 
 

@@ -15,13 +15,13 @@ collections:
   - mugs
   - best-sellers
 
-image: /assets/images/products/backyard-beyond-mug-001/black-front.jpg
+image: /assets/images/products/backyard-beyond-mug-001/black-front.webp
 
 images:
-  - /assets/images/products/backyard-beyond-mug-001/black-front.jpg
-  - /assets/images/products/backyard-beyond-mug-001/black-left.jpg
-  - /assets/images/products/backyard-beyond-mug-001/black-context1.jpg
-  - /assets/images/products/backyard-beyond-mug-001/black-context2.jpg
+  - /assets/images/products/backyard-beyond-mug-001/black-front.webp
+  - /assets/images/products/backyard-beyond-mug-001/black-left.webp
+  - /assets/images/products/backyard-beyond-mug-001/black-context1.webp
+  - /assets/images/products/backyard-beyond-mug-001/black-context2.webp
 
 short_description: >
   Keep your coffee warm and your backyard BBQ spirit alive.

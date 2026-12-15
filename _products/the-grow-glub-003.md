@@ -15,12 +15,12 @@ collections:
   - aprons
   - best-sellers
 
-image: /assets/images/products/the-grow-club-003/white-context.jpg
+image: /assets/images/products/the-grow-club-003/white-context.webp
 
 images:
-  - /assets/images/products/the-grow-club-003/white-front.jpg
-  - /assets/images/products/the-grow-club-003/white-close.jpg
-  - /assets/images/products/the-grow-club-003/white-context.jpg
+  - /assets/images/products/the-grow-club-003/white-front.webp
+  - /assets/images/products/the-grow-club-003/white-close.webp
+  - /assets/images/products/the-grow-club-003/white-context.webp
 
 
 short_description: >

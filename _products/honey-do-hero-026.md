@@ -14,23 +14,21 @@ collections:
   - honey-do
   - shirts
 
-image: /assets/images/products/honey-do-hero-026/graphite-front.jpg
+image: /assets/images/products/honey-do-hero-026/graphite-front.webp
 
 images:
-  - /assets/images/products/honey-do-hero-026/white-front.jpg
-  - /assets/images/products/honey-do-hero-026/white-back.jpg
-  - /assets/images/products/honey-do-hero-026/black-front.jpg
-  - /assets/images/products/honey-do-hero-026/black-back.jpg
-  - /assets/images/products/honey-do-hero-026/grey-front.jpg
-  - /assets/images/products/honey-do-hero-026/grey-back.jpg
-  - /assets/images/products/honey-do-hero-026/green-front.jpg
-  - /assets/images/products/honey-do-hero-026/green-back.jpg
-  - /assets/images/products/honey-do-hero-026/graphite-front.jpg
-  - /assets/images/products/honey-do-hero-026/graphite-back.jpg
-  - /assets/images/products/honey-do-hero-026/military-front.jpg
-  - /assets/images/products/honey-do-hero-026/military-back.jpg
-  - /assets/images/products/honey-do-hero-026/heather-front.jpg
-  - /assets/images/products/honey-do-hero-026/heather-back.jpg    
+  - /assets/images/products/honey-do-hero-026/white-front.webp
+  - /assets/images/products/shared/white-back-05d6cfb2bb53.webp
+  - /assets/images/products/honey-do-hero-026/black-front.webp
+  - /assets/images/products/shared/black-back-f96ea32404e6.webp
+  - /assets/images/products/honey-do-hero-026/green-front.webp
+  - /assets/images/products/shared/green-back-060593f1be6c.webp
+  - /assets/images/products/honey-do-hero-026/graphite-front.webp
+  - /assets/images/products/shared/graphite-back-f1eba1cfcba5.webp
+  - /assets/images/products/honey-do-hero-026/military-front.webp
+  - /assets/images/products/shared/military-back-c06a5b3d835f.webp
+  - /assets/images/products/honey-do-hero-026/heather-front.webp
+  - /assets/images/products/shared/heather-back-f85555129a56.webp
 
 
 short_description: >

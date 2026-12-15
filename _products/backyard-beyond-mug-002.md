@@ -15,14 +15,14 @@ collections:
   - mugs
   - best-sellers
 
-image: /assets/images/products/backyard-beyond-mug-002/black-front.jpg
+image: /assets/images/products/backyard-beyond-mug-002/black-front.webp
 
 images:
-  - /assets/images/products/backyard-beyond-mug-002/black-front.jpg
-  - /assets/images/products/backyard-beyond-mug-002/black-front-cold.jpg
-  - /assets/images/products/backyard-beyond-mug-002/black-left.jpg
-  - /assets/images/products/backyard-beyond-mug-002/black-context1.jpg
-  - /assets/images/products/backyard-beyond-mug-002/black-context2.jpg
+  - /assets/images/products/backyard-beyond-mug-002/black-front.webp
+  - /assets/images/products/backyard-beyond-mug-002/black-front-cold.webp
+  - /assets/images/products/backyard-beyond-mug-002/black-left.webp
+  - /assets/images/products/backyard-beyond-mug-002/black-context1.webp
+  - /assets/images/products/backyard-beyond-mug-002/black-context2.webp
 
 short_description: >
   Fuel your mornings with a little backyard BBQ personality.

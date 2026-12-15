@@ -16,15 +16,15 @@ collections:
   - mugs
   - best-sellers
 
-image: /assets/images/products/honey-do-tblr-006/context.jpg
+image: /assets/images/products/honey-do-tblr-006/context.webp
 
 images:
-  - /assets/images/products/honey-do-tblr-006/front.jpg
-  - /assets/images/products/honey-do-tblr-006/back.jpg
-  - /assets/images/products/honey-do-tblr-006/bottom.jpg
-  - /assets/images/products/honey-do-tblr-006/left.jpg
-  - /assets/images/products/honey-do-tblr-006/front-can.jpg
-  - /assets/images/products/honey-do-tblr-006/back-can.jpg
+  - /assets/images/products/honey-do-tblr-006/front.webp
+  - /assets/images/products/shared/back-c95a375c2f5a.webp
+  - /assets/images/products/honey-do-tblr-006/bottom.webp
+  - /assets/images/products/honey-do-tblr-006/left.webp
+  - /assets/images/products/honey-do-tblr-006/front-can.webp
+  - /assets/images/products/shared/back-can-4b562e3843bc.webp
 
 
 

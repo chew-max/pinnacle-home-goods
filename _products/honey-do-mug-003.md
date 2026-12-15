@@ -15,14 +15,14 @@ collections:
   - mugs
   - best-sellers
 
-image: /assets/images/products/honey-do-mug-003/front.jpg
+image: /assets/images/products/honey-do-mug-003/front.webp
 
 images:
-  - /assets/images/products/honey-do-mug-003/front.jpg
-  - /assets/images/products/honey-do-mug-003/back.jpg
-  - /assets/images/products/honey-do-mug-003/left.jpg
-  - /assets/images/products/honey-do-mug-003/right.jpg
-  - /assets/images/products/honey-do-mug-003/full.jpg
+  - /assets/images/products/honey-do-mug-003/front.webp
+  - /assets/images/products/shared/back-39b582ec6598.webp
+  - /assets/images/products/honey-do-mug-003/left.webp
+  - /assets/images/products/honey-do-mug-003/right.webp
+  - /assets/images/products/honey-do-mug-003/full.webp
 
 
 

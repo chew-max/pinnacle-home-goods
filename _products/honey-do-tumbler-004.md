@@ -15,14 +15,14 @@ collections:
   - tumblers
   - best-sellers
 
-image: /assets/images/products/honey-do-tblr-004/context.jpg
+image: /assets/images/products/honey-do-tblr-004/context.webp
 
 images:
-  - /assets/images/products/honey-do-tblr-004/front.jpg
-  - /assets/images/products/honey-do-tblr-004/left.jpg
-  - /assets/images/products/honey-do-tblr-004/right.jpg
-  - /assets/images/products/honey-do-tblr-004/open.jpg
-  - /assets/images/products/honey-do-tblr-004/context.jpg
+  - /assets/images/products/honey-do-tblr-004/front.webp
+  - /assets/images/products/honey-do-tblr-004/left.webp
+  - /assets/images/products/honey-do-tblr-004/right.webp
+  - /assets/images/products/honey-do-tblr-004/open.webp
+  - /assets/images/products/honey-do-tblr-004/context.webp
 
 
 

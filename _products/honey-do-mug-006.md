@@ -15,13 +15,13 @@ collections:
   - mugs
 
 
-image: /assets/images/products/honey-do-mug-006/white-front.jpg
+image: /assets/images/products/honey-do-mug-006/white-front.webp
 
 images:
-  - /assets/images/products/honey-do-mug-006/white-front.jpg
-  - /assets/images/products/honey-do-mug-006/white-back.jpg
-  - /assets/images/products/honey-do-mug-006/white-left.jpg
-  - /assets/images/products/honey-do-mug-006/white-context.jpg
+  - /assets/images/products/honey-do-mug-006/white-front.webp
+  - /assets/images/products/shared/back-39b582ec6598.webp
+  - /assets/images/products/honey-do-mug-006/white-left.webp
+  - /assets/images/products/honey-do-mug-006/white-context.webp
 
 
 

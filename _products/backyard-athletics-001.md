@@ -15,12 +15,12 @@ collections:
   - hats
   - best-sellers
 
-image: /assets/images/products/backyard-athletics-001/front.jpg
+image: /assets/images/products/backyard-athletics-001/front.webp
 
 images:
-  - /assets/images/products/backyard-athletics-001/front.jpg
-  - /assets/images/products/backyard-athletics-001/back.jpg
-  - /assets/images/products/backyard-athletics-001/side.jpg
+  - /assets/images/products/backyard-athletics-001/front.webp
+  - /assets/images/products/backyard-athletics-001/back.webp
+  - /assets/images/products/backyard-athletics-001/side.webp
 
 short_description: >
   Bring classic sporting style to your weekend adventures

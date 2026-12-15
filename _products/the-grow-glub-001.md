@@ -15,30 +15,30 @@ collections:
   - shirts
   - best-sellers
 
-image: /assets/images/products/the-grow-club-001/olive-back.jpg
+image: /assets/images/products/the-grow-club-001/olive-back.webp
 
 images:
-  - /assets/images/products/the-grow-club-001/olive-back.jpg
-  - /assets/images/products/the-grow-club-001/olive-front.jpg
-  - /assets/images/products/the-grow-club-001/olive-collar.jpg
-  - /assets/images/products/the-grow-club-001/clay-back.jpg
-  - /assets/images/products/the-grow-club-001/clay-front.jpg
-  - /assets/images/products/the-grow-club-001/clay-context.jpg
-  - /assets/images/products/the-grow-club-001/grey-back.jpg
-  - /assets/images/products/the-grow-club-001/grey-front.jpg
-  - /assets/images/products/the-grow-club-001/grey-context.jpg
-  - /assets/images/products/the-grow-club-001/red-back.jpg
-  - /assets/images/products/the-grow-club-001/red-front.jpg
-  - /assets/images/products/the-grow-club-001/red-context.jpg
-  - /assets/images/products/the-grow-club-001/stone-back.jpg
-  - /assets/images/products/the-grow-club-001/stone-front.jpg
-  - /assets/images/products/the-grow-club-001/stone-context.jpg
-  - /assets/images/products/the-grow-club-001/tan-back.jpg
-  - /assets/images/products/the-grow-club-001/tan-front.jpg
-  - /assets/images/products/the-grow-club-001/tan-collar.jpg
-  - /assets/images/products/the-grow-club-001/green-back.jpg
-  - /assets/images/products/the-grow-club-001/green-front.jpg
-  - /assets/images/products/the-grow-club-001/green-context.jpg
+  - /assets/images/products/the-grow-club-001/olive-back.webp
+  - /assets/images/products/the-grow-club-001/olive-front.webp
+  - /assets/images/products/the-grow-club-001/olive-collar.webp
+  - /assets/images/products/the-grow-club-001/clay-back.webp
+  - /assets/images/products/the-grow-club-001/clay-front.webp
+  - /assets/images/products/the-grow-club-001/clay-context.webp
+  - /assets/images/products/the-grow-club-001/grey-back.webp
+  - /assets/images/products/the-grow-club-001/grey-front.webp
+  - /assets/images/products/the-grow-club-001/grey-context.webp
+  - /assets/images/products/the-grow-club-001/red-back.webp
+  - /assets/images/products/the-grow-club-001/red-front.webp
+  - /assets/images/products/the-grow-club-001/red-context.webp
+  - /assets/images/products/the-grow-club-001/stone-back.webp
+  - /assets/images/products/the-grow-club-001/stone-front.webp
+  - /assets/images/products/the-grow-club-001/stone-context.webp
+  - /assets/images/products/the-grow-club-001/tan-back.webp
+  - /assets/images/products/the-grow-club-001/tan-front.webp
+  - /assets/images/products/the-grow-club-001/tan-collar.webp
+  - /assets/images/products/the-grow-club-001/green-back.webp
+  - /assets/images/products/the-grow-club-001/green-front.webp
+  - /assets/images/products/the-grow-club-001/green-context.webp
 
 
 short_description: >

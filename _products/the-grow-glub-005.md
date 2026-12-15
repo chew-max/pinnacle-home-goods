@@ -15,13 +15,13 @@ collections:
   - accessories
   - best-sellers
 
-image: /assets/images/products/the-grow-club-005/context.jpg
+image: /assets/images/products/the-grow-club-005/context.webp
 
 images:
-  - /assets/images/products/the-grow-club-005/front.jpg
-  - /assets/images/products/the-grow-club-005/back.jpg
-  - /assets/images/products/the-grow-club-005/girl.jpg
-  - /assets/images/products/the-grow-club-005/context.jpg
+  - /assets/images/products/the-grow-club-005/front.webp
+  - /assets/images/products/the-grow-club-005/back.webp
+  - /assets/images/products/the-grow-club-005/girl.webp
+  - /assets/images/products/the-grow-club-005/context.webp
 
 
 short_description: >
