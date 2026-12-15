@@ -1,7 +1,7 @@
 ---
 layout: product
 
-title: 'Rooted botanical design Apron | floral herbs illustration, gardening theme'
+title: 'Rooted Botanical Garden & Kitchen Apron'
 slug: the-grow-club-003
 
 product_id: "TGCR-003"
@@ -43,6 +43,5 @@ description: >
   - Do not iron
 
 seo_description: >
-  The Garden Club graphic Tee,
-  available in multiple colors and sizes from Pinnacle Home Goods.
+  The Garden Club graphic Apron, available in multiple colors and sizes from Pinnacle Home Goods.
 ---

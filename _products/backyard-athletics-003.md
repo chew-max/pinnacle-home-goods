@@ -23,27 +23,45 @@ images:
   - /assets/images/products/backyard-athletics-003/side.jpg
   - /assets/images/products/backyard-athletics-003/context.jpg
 
-
-
-
 short_description: >
-  For the professional amateur who somehow became
-  the expert on everything.
+  Bring personality to the pickleball court with the
+  Crossed Paddles 2026 Classic Dad Cap. Featuring white
+  embroidered crossed paddles against a timeless navy
+  background, this everyday cap celebrates friendly
+  competition, outdoor recreation, and the love of the game.
 
-description: >
-  A quiet nod to early mornings, long practices, and the people who keep showing up. This classic dad cap features a clean crossed-paddles design with “2026” embroidered on the front—a subtle way to carry a shared memory, milestone, or team spirit wherever the day leads. The low-profile, unstructured fit feels easy and relaxed, while the precurved visor keeps the look understated. Wear it to the lake, around town, at team gatherings, or while cheering from the sidelines. The adjustable antique brass buckle lets you fine-tune the fit, and the cotton construction makes it a dependable everyday staple.
+description: |
+  **Good Games. Great Company. A Little Friendly Competition.**
 
-  Product features
-  - Unstructured, low-profile design for comfortable everyday wear
-  - Durable 6-panel construction with eyelets and a stitched Permacurv® visor
-  - Precurved visor with a color-matched underbill
-  - Adjustable self-fabric strap with antique brass buckle and grommet
-  - Made from 100% cotton; Green Camo is 65% polyester and 35% cotton
+  Whether you're dominating the pickleball court or still figuring out how to stay out of the kitchen, the Pinnacle Home Goods Crossed Paddles 2026 Classic Dad Cap brings personality to your game.
 
-  Care instructions
-  - Use warm water and dish soap and clean spots off your hat. It's not necessary to soak the whole item. For hard to clean spots use a soft bristled brush.
+  Featuring two crossed pickleball paddles framed by the year 2026, this cap combines classic sporting heritage with a clean, understated design. The contrasting white embroidery against a timeless navy background creates a versatile look that works just as well off the court as it does on it.
 
+  With its classic dad cap silhouette and curved brim, this everyday essential pairs effortlessly with your favorite athletic wear, casual outfits, and weekend essentials.
+
+  Made for dedicated pickleball players, recreational competitors, and anyone who enjoys a little friendly rivalry, this cap celebrates the social side of sports and the simple pleasure of getting outside.
+
+  ### Product Highlights
+
+  - Signature crossed pickleball paddles design
+  - White embroidered 2026 graphic
+  - Classic navy colorway
+  - Timeless dad cap silhouette
+  - Unstructured, low-profile design
+  - Six-panel construction
+  - Precurved visor
+  - Adjustable strap with antique brass buckle
+  - 100% cotton construction
+  - One-size design
+  - Versatile everyday styling
+  - Great gift for pickleball players and enthusiasts
+
+  Part of the Pinnacle Home Goods Backyard Athletics Collection, celebrating outdoor recreation, friendly competition, and good times with great people.
+
+  **Play Hard. Laugh Often. Keep It Friendly.**
+
+  *Pinnacle Home Goods — Home Goods with Personality.*
+  
 seo_description: >
-  Backyard Athletics Hat,
-  available in multiple colors and sizes from Pinnacle Home Goods.
+  Backyard Athletics Hat, Crossed Paddles 2026 Classic Dad Cap, available in multiple colors and sizes from Pinnacle Home Goods.
 ---

@@ -1,7 +1,7 @@
 ---
 layout: product
 
-title: 'Rooted plant graphic Tee | Gardening shirt, botanical roots design'
+title: 'Rooted Botanical Graphic T-Shirt'
 slug: the-grow-club-001
 
 product_id: "TGCR-001"
@@ -42,24 +42,78 @@ images:
 
 
 short_description: >
-  Stay Rooted with a little bit of grow therapy.
+  Stay grounded and embrace a little dirt therapy with
+  the Rooted Botanical Graphic T-Shirt. Featuring detailed
+  plant and exposed roots artwork, signature ROOTED.
+  lettering, and vintage-inspired botanical styling,
+  this tee celebrates gardening, personal growth, and
+  the simple pleasures of outdoor living.
 
-description: >
-  Soft, lived-in tee with a quiet, grounded vibe — made for people who find calm in soil-streaked hands and slow weekend projects. The front features a small, understated chest mark; the back shows a bold plant-and-root motif with the word “ROOTED.” beneath, evoking steady growth and time spent outdoors. Lightweight, breathable cotton and a neat crew neckline make this shirt easy to layer or wear on its own. It wears like a dependable companion for garden mornings, plant swaps, and afternoons spent turning soil into stories.
+description: |
+  **Stay Grounded. Get Dirty. Keep Growing.**
 
-  Product features
-  - 100% Airlume combed and ring-spun cotton (lightweight, breathable)
-  - Side seams and ribbed knit collar for shape retention
-  - Shoulder tape for seam stability and reduced stretching
-  - Tear-away label to minimize skin irritation; REACH certified
-  - Prints applied via DTF or DTG depending on area for crisp, vibrant designs
+  Some people call it gardening. We call it dirt therapy.
 
-  Care instructions
-  - Machine wash: cold (max 30C or 90F)
-  - Non-chlorine: bleach as needed
-  - Tumble dry: low heat
-  - Iron, steam or dry: medium heat
-  - Do not dryclean
+  The Pinnacle Home Goods Rooted Botanical Graphic
+  T-Shirt celebrates the connection between nature,
+  personal growth, and the simple joy of spending
+  time outdoors.
+
+  Featuring a bold botanical illustration of flourishing
+  leaves and intricate exposed roots, the back design
+  showcases our signature **ROOTED.** lettering alongside
+  the inscription **EST. WEEKENDS — DIRT THERAPY.**
+
+  The understated front chest graphic complements the
+  larger back artwork, creating a balanced aesthetic
+  that blends vintage botanical artistry with modern
+  casual style.
+
+  Designed for everyday comfort, its lightweight,
+  breathable fabric and classic crewneck silhouette
+  make it an effortless addition to your casual wardrobe.
+
+  Whether you're tending to your garden, browsing your
+  favorite plant nursery, enjoying a slow weekend
+  outdoors, or simply embracing your love for nature,
+  this shirt is designed for those who feel most at
+  home when they're growing something.
+
+  ### Product Highlights
+
+  - Detailed botanical plant and exposed roots illustration
+  - Signature ROOTED. typography
+  - EST. WEEKENDS — DIRT THERAPY inscription
+  - Understated front chest graphic
+  - Large statement back graphic
+  - Vintage-inspired botanical aesthetic
+  - Soft, lightweight, breathable fabric
+  - Classic unisex crewneck silhouette
+  - Ribbed collar and reinforced shoulder seams
+  - Tear-away neck label
+  - Available in multiple nature-inspired heather colors
+  - Available in sizes XS through 4XL
+  - Perfect for gardening, outdoor activities,
+    and casual everyday wear
+  - Thoughtful gift for gardeners, plant parents,
+    and nature enthusiasts
+
+  ### Care Instructions
+
+  - Machine wash cold (maximum 30°C / 90°F)
+  - Use non-chlorine bleach only when needed
+  - Tumble dry on low heat
+  - Iron or steam at medium heat
+  - Avoid ironing directly over printed artwork
+  - Do not dry clean
+
+  Part of the Pinnacle Home Goods Rooted Collection,
+  celebrating nature, personal growth, peaceful weekends,
+  and the simple pleasures of outdoor living.
+
+  **Good Things Grow from Strong Roots.**
+
+  *Pinnacle Home Goods — Home Goods with Personality.*
 
 seo_description: >
   Rooted plant graphic Tee,

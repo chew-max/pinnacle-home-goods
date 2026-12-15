@@ -1,7 +1,7 @@
 ---
 layout: product
 
-title: 'Yeah, I Smoke Grilling Machine Apron'
+title: 'Yeah, I Smoke — Grilling Machine Apron'
 slug: honey-do-apron-003
 
 product_id: "HDA-003"
@@ -26,35 +26,45 @@ images:
   - /assets/images/products/honey-do-apron-003/blue-front.jpg
 
 
-
-
-
-
 short_description: >
-  For the professional amateur who somehow became
-  the household expert on everything.
+  For the backyard pitmaster who takes smoking meat seriously
+  but never takes themselves too seriously. Featuring a
+  vintage-inspired smoker graphic and the cheeky "Yeah, I smoke."
+  statement, this apron brings humor, personality, and
+  everyday practicality to every barbecue.
 
-description: >
-  Made for the person who takes barbecue seriously, this cotton twill bib apron pairs a bold smoker graphic with the quiet confidence of someone who knows their way around a brisket. The “Yeah, I smoke.” design says it without needing a long story—just fire, patience, and a little smoke in the air. Durable enough for backyard cooks, pitmasters, and weekend grill crews, it brings character to cookouts, barbecue competitions, Father’s Day gatherings, and slow Sunday smoke sessions. The roomy front pocket keeps tools and accessories close while the adjustable neck strap and secure waist ties keep the apron comfortably in place from the first spark to the final slice.
+description: |
+  **Low and Slow. That's How I Roll.**
 
-  Product features
-  - Durable 9.4-ounce, 100% cotton twill construction
-  - Adjustable self-fabric neck strap with antique brass grommet
-  - Large divided front pocket for tools and accessories
-  - Dyed-to-match herringbone tape waist ties for a secure fit
-  - Generous 13-inch chest width and 32-inch length for ample coverage
+  Some people have hobbies. Others have smokers, secret rub recipes, and strong opinions about brisket.
 
-  Care instructions
-  - Clean with a dry cloth
-  - Do not wash
-  - Do not bleach
-  - Do not tumble dry
-  - Do not iron
-  - Do not dryclean
-  - Wipe the dust or any dirt off gently with a clean, dry cloth.
+  The Pinnacle Home Goods Yeah, I Smoke Grilling Machine Apron is made for backyard pitmasters, weekend grill warriors, and anyone who considers smoking meat an art form rather than just a way to cook dinner.
+
+  Featuring a vintage-inspired smoker illustration paired with the cheeky statement **"Yeah, I smoke."**, this apron delivers the perfect combination of barbecue culture, backyard humor, and everyday practicality.
+
+  An adjustable neck strap, waist ties, and convenient front pockets make it a practical companion for everything from preparing your signature rub to tending the smoker during an all-day barbecue session.
+
+  Whether you're hosting a backyard cookout, perfecting your ribs, or reminding everyone who the real grill master is, this apron brings personality to every cook.
+
+  ### Product Highlights
+
+  - Vintage-inspired smoker illustration
+  - Humorous "Yeah, I smoke." graphic
+  - Adjustable neck strap
+  - Waist ties for an adjustable fit
+  - Convenient front pockets for grilling essentials
+  - One-size-fits-most design
+  - Available in Rich Red, True Royal, White, Brown, and Deep Black
+  - Perfect for grilling, smoking, barbecuing, and outdoor cooking
+  - Great gift for pitmasters, barbecue enthusiasts, dads, and backyard chefs
+
+  Part of the Pinnacle Home Goods Smoke Club collection, celebrating good food, great company, and the unmistakable aroma of backyard barbecue.
+
+  **Good Smoke. Great Food. Better Company.**
+
+  *Pinnacle Home Goods — Home Goods with Personality.*
 
 
 seo_description: >
-  Professional Amateur Ceramic Coffee Mug,
-  available in multiple colors and sizes from Pinnacle Home Goods.
+  The Pinnacle Home Goods Yeah, I Smoke Grilling Machine Apron, available in multiple colors and sizes from Pinnacle Home Goods.
 ---

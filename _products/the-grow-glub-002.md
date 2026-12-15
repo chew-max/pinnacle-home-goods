@@ -1,7 +1,7 @@
 ---
 layout: product
 
-title: 'Botanical Flowers "The Garden Club" Tee | Floral Garden Shirt'
+title: 'The Garden Club Botanical Floral T-Shirt'
 slug: the-grow-club-002
 
 product_id: "TGCR-002"
@@ -27,24 +27,85 @@ images:
   - /assets/images/products/the-grow-club-002/tan-front.jpg
 
 short_description: >
-  Stay Rooted with a little bit of grow therapy.
+  Celebrate your love for gardening with The Garden Club
+  Botanical Floral T-Shirt. Featuring delicate wildflower
+  illustrations and elegant Garden Club typography,
+  this nature-inspired tee brings timeless botanical
+  charm to your everyday wardrobe.
 
-description: >
-  Soft, lived-in comfort meets quiet garden charm. This lightweight crew tee drapes gently over mornings spent potting soil, swapping seeds, or sipping tea on the porch. A row of hand-drawn wildflowers arches above the understated “The Garden Club” script, printed in a muted tone that feels like dried petals against a warm, neutral background. It layers easily under a cardigan or wears solo while bending over raised beds, carrying clippings, or joining friends at a plant swap. Breathable cotton keeps you cool while the tear-away label and ribbed collar stay comfortable after many wears. It’s for people who love slow afternoons, community seed-shelves, and the small rituals of tending things to life.
+description: |
+  **Plant Happiness. Grow Naturally. Bloom Beautifully.**
 
-  Product features
-  - 100% Airlume combed ring-spun cotton; lightweight 4.2 oz fabric for breathable comfort
-  - Side seams and shoulder tape for shape retention and a structured fit
-  - Ribbed knit collar with seam and retail crew neckline for a classic look
-  - Soft, tear-away label to minimize irritation; REACH certified compliance
-  - Printed using detailed DTF or DTG techniques (varies by provider) for crisp floral artwork
+  For those who would rather be in the garden.
 
-  Care instructions
-  - Machine wash: cold (max 30C or 90F)
-  - Non-chlorine: bleach as needed
-  - Tumble dry: low heat
-  - Iron, steam or dry: medium heat
-  - Do not dryclean
+  The Pinnacle Home Goods Garden Club Botanical Floral
+  T-Shirt celebrates the beauty of wildflowers, the joy
+  of gardening, and the peaceful moments found in nature.
+
+  Featuring an elegant arrangement of delicately
+  illustrated flowers and botanical stems above our
+  signature **THE GARDEN CLUB** lettering, this tee
+  blends vintage botanical artistry with timeless
+  everyday style.
+
+  The minimalist floral linework and earthy color
+  palette create a naturally understated aesthetic,
+  perfect for anyone who appreciates the beauty
+  of growing things.
+
+  Soft, breathable fabric and a classic crewneck
+  silhouette provide everyday comfort, while the
+  versatile design pairs effortlessly with jeans,
+  shorts, and your favorite casual layers.
+
+  Whether you're tending to your flower beds,
+  exploring a local farmers market, visiting your
+  favorite plant nursery, or enjoying a relaxing
+  weekend outdoors, this shirt brings a little
+  botanical personality wherever you go.
+
+  ### Product Highlights
+
+  - Elegant wildflower and botanical line-art illustration
+  - Signature THE GARDEN CLUB typography
+  - Vintage-inspired floral artwork
+  - Soft, lightweight, breathable fabric
+  - Classic unisex crewneck silhouette
+  - Ribbed knit collar
+  - Side-seamed construction for shape retention
+  - Reinforced shoulder seams
+  - Tear-away neck label
+  - Available in earthy, nature-inspired colors
+  - Available in sizes XS through 2XL
+  - Perfect for gardening, outdoor activities,
+    and casual everyday wear
+  - Thoughtful gift for gardeners, plant parents,
+    flower lovers, and nature enthusiasts
+
+  ### Available Colors
+
+  - Pebble Brown
+  - Heather Stone
+  - Heather Tan
+  - Heather Clay
+  - Heather Cool Grey
+
+  ### Care Instructions
+
+  - Machine wash cold (maximum 30°C / 90°F)
+  - Use non-chlorine bleach only when needed
+  - Tumble dry on low heat
+  - Iron or steam at medium heat
+  - Avoid ironing directly over printed artwork
+  - Do not dry clean
+
+  Part of the Pinnacle Home Goods Garden Club Collection,
+  celebrating the beauty of nature, the joy of growing,
+  and the simple pleasures of outdoor living.
+
+  **Life Is Better in Full Bloom.**
+
+  *Pinnacle Home Goods — Home Goods with Personality.*
 
 seo_description: >
   The Garden Club graphic Tee,

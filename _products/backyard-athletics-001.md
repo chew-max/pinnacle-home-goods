@@ -1,7 +1,7 @@
 ---
 layout: product
 
-title: '2026 Trucker Cap | Backyard Athletics Hat'
+title: 'Backyard Athletics 2026 Crossed Paddles Trucker Cap'
 slug: backyard-athletics-001
 
 product_id: "BYA-001"
@@ -22,26 +22,80 @@ images:
   - /assets/images/products/backyard-athletics-001/back.jpg
   - /assets/images/products/backyard-athletics-001/side.jpg
 
-
-
-
 short_description: >
-  For the professional amateur who somehow became
-  the expert on everything.
+  Bring classic sporting style to your weekend adventures
+  with the Backyard Athletics 2026 Crossed Paddles Trucker
+  Cap. Featuring signature crossed pickleball paddles,
+  collegiate-inspired lettering, and breathable mesh
+  construction, this cap celebrates friendly competition
+  and the outdoor lifestyle.
 
-description: >
-  This trucker cap brings a relaxed, lakeside energy to everyday wear. The foam front displays a stitched-style crossed paddles motif with a subtle ’20’ and ’26’ on either side, while the breathable mesh back keeps you cool during long afternoons outdoors. The curved visor and six-row stitching give it a classic trucker silhouette, and the adjustable snapback ensures a comfortable fit for most adults. It’s the kind of cap you grab when you’re packing a cooler, loading a paddleboard, or just running out for coffee after a sunrise on the water.
+description: |
+  **Play Outside. Good People. Better Games.**
 
-  Product features
-  - Seven multicolor combinations to match your style
-  - Adjustable plastic snap closure fits 20–24” (one size most)
-  - 100% polyester foam front with 100% nylon mesh back for breathability
-  - Vibrant, fade-resistant prints with six-row stitched visor
-  - Color-matched undervisor, sweatband, braid and closure; creases relax after unpacking
+  For the weekend competitors, pickleball enthusiasts,
+  and backyard athletes who take their fun seriously.
 
-  Care instructions
-  - Use warm water and dish soap and clean spots off your hat. It's not necessary to soak the whole item. For hard to clean spots use a soft bristled brush.
+  The Pinnacle Home Goods Backyard Athletics 2026
+  Crossed Paddles Trucker Cap combines classic athletic
+  styling with laid-back outdoor personality.
 
+  Featuring our signature crossed pickleball paddles
+  and collegiate-inspired **2026** lettering, this
+  cap delivers a vintage sporting aesthetic with a
+  modern recreational twist.
+
+  The contrasting white foam front panel, dark navy
+  curved visor, and breathable mesh backing create
+  a timeless look built for sunny afternoons and
+  casual competition.
+
+  Designed with an adjustable snapback closure,
+  lightweight construction, and ventilated mesh
+  backing, this cap offers everyday comfort for
+  outdoor adventures and recreational activities.
+
+  Whether you're dominating the pickleball court,
+  enjoying a backyard tournament, hanging out with
+  friends, or defending your unofficial neighborhood
+  championship, this cap is your everyday sporting
+  companion.
+
+  ### Product Highlights
+
+  - Signature crossed pickleball paddles graphic
+  - Collegiate-inspired 2026 lettering
+  - Classic two-tone trucker cap design
+  - White front panel with dark navy accents
+  - 100% polyester foam front panel
+  - 100% nylon mesh backing
+  - Lightweight, breathable construction
+  - Curved visor with six rows of stitching
+  - Adjustable plastic snapback closure
+  - Fade-resistant printed artwork
+  - Coordinated visor, sweatband, and decorative braid
+  - One size fits most adults (20–24 inches)
+  - Perfect for pickleball, backyard games,
+    outdoor recreation, and casual everyday wear
+  - Great gift for pickleball players, recreational
+    athletes, and outdoor enthusiasts
+
+  ### Care Instructions
+
+  - Spot clean using warm water and mild dish soap
+  - Avoid fully submerging the cap
+  - Use a soft-bristled brush for stubborn spots
+  - Allow to air dry
+
+  Part of the Pinnacle Home Goods Backyard Athletics
+  Collection, celebrating friendly competition,
+  outdoor recreation, and the good times shared
+  between games.
+
+  **Professional Amateurs. Legendary Weekends.**
+
+  *Pinnacle Home Goods — Home Goods with Personality.*
+  
 seo_description: >
   Backyard Athletics Hat,
   available in multiple colors and sizes from Pinnacle Home Goods.
