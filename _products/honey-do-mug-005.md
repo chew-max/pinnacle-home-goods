@@ -24,26 +24,67 @@ images:
   - /assets/images/products/honey-do-mug-005/white-context.jpg
 
 
-
-
-
-
 short_description: >
-  For the professional amateur who somehow became
+  Every household hero needs a little caffeine.
+  Featuring bold, retro comic book artwork and the
+  signature "Same House. Different Mission." slogan,
+  this Honey-Do Hero mug celebrates the professional
+  amateur tackling one household project at a time.
+
+description: |
+  **Same House. Different Mission. Every Hero Needs Coffee.**
+
+  Behind every completed honey-do list is a hero powered
+  by caffeine, questionable expertise, and an impressive
+  amount of confidence.
+
+  The Pinnacle Home Goods **Honey-Do Hero Mug 3**
+  celebrates the everyday handyman who somehow became
   the household expert on everything.
 
-description: >
-  This glossy ceramic mug brings humor and heart to every coffee break. Bold, comic-style artwork shows a DIY-loving ‘Honey-Do Hero’ taking a beat among tools and checklists — equal parts proud and amused. The bright colors and crisp print pop against the clean white surface, making the illustration feel lively and personal. It’s the kind of mug that sits on a workbench or kitchen counter and sparks a smile while someone plans their next project or teases about their endless to-do list. Durable, lead- and BPA-free ceramic with a comfortable C-handle makes it easy to reach for morning coffee, an afternoon tea, or a late-night planning session.
+  Featuring bold, vintage comic book-inspired artwork,
+  this ceramic coffee mug showcases the Honey-Do Hero
+  equipped with a power drill, tool belt, superhero cape,
+  and an ever-growing list of household projects.
 
-  Product features
-  - Microwave-safe for quick reheats
-  - Dishwasher-safe for easy cleaning
-  - Vibrant, crisp color printing
-  - Glossy white ceramic with comfortable C-handle
-  - Available in 11oz and 15oz; lead- and BPA-free
+  Vibrant red and yellow lettering brings the design
+  to life, while the signature
+  **"Same House. Different Mission."** slogan captures
+  the unpredictable adventures of homeownership.
 
-  Care instructions
-  - Clean in dishwasher or wash by hand with warm water and dish soap
+  Whether you're preparing for another weekend project,
+  taking a well-earned coffee break, or figuring out
+  what that extra screw was supposed to do, this mug
+  is your official fuel station.
+
+  ### Product Highlights
+
+  - Vibrant, retro comic book-inspired artwork
+  - Signature Honey-Do Hero character
+  - "Same House. Different Mission." slogan
+  - Glossy white ceramic construction
+  - Comfortable C-shaped handle
+  - Available in 11 oz and 15 oz sizes
+  - Microwave and dishwasher safe
+  - Lead-free and BPA-free construction
+  - Perfect for coffee, tea, and everyday beverages
+  - Great gift for dads, husbands, homeowners,
+    handymen, and DIY enthusiasts
+
+  ### Care Instructions
+
+  - Dishwasher safe
+  - Hand wash with warm water and mild dish soap
+    as an alternative
+
+  Part of the Pinnacle Home Goods **Honey-Do Hero
+  Collection**, celebrating everyday ingenuity,
+  household adventures, and the humor behind
+  getting things done.
+
+  **Licensed? No. Confidence? Absolutely.**
+
+  *Pinnacle Home Goods — Home Goods with Personality.*
 
 
 seo_description: >

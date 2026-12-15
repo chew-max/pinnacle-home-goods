@@ -22,28 +22,73 @@ images:
   - /assets/images/products/backyard-beyond-001/white-front2.jpg
   - /assets/images/products/backyard-beyond-001/white-back.jpg
 
-
-
 short_description: >
-  For the professional amateur who somehow became
-  the household expert on everything.
+  A little smoke, a little humor, and a whole lot of
+  backyard personality. Featuring a vintage-inspired
+  BBQ smoker illustration and the signature "Yeah, I Smoke"
+  statement, this tee is made for pitmasters and lovers
+  of the low and slow lifestyle.
 
-description: >
-  A lighthearted tee for people who appreciate a little smoke, a lot of character, and a good sewing-room joke. The front features a vintage-style sewing machine with the cheeky phrase “Yeah, I smoke.” It brings playful maker energy to studio days, craft fairs, quilting circles, and casual coffee runs. Made from lightweight Airlume combed and ring-spun cotton, it feels breathable and easy to layer. The retail fit and classic crew neckline keep the look neat, while side seams, shoulder tape, and a ribbed collar help the shirt hold its shape. A tear-away label adds comfort for all-day wear. Adult sizing; REACH certified. Bella+Canvas produces its garments through humane, no-sweat-shop practices and is Platinum WRAP certified.
+description: |
+  **Yeah, I Smoke. The Good Kind.**
 
-  Product features
-  - 100% Airlume combed and ring-spun cotton; lightweight 4.2 oz/yd² fabric
-  - Retail fit with a classic crew neckline
-  - Ribbed knit collar with seam for shape retention
-  - Side seams and shoulder tape provide structure and stability
-  - Tear-away label helps minimize skin irritation
+  Some people collect hobbies. Others collect smokers,
+  grilling accessories, and excuses to fire up the barbecue.
 
-  Care instructions
-  - Machine wash: cold (max 30C or 90F)
-  - Non-chlorine: bleach as needed
-  - Tumble dry: low heat
-  - Iron, steam or dry: medium heat
-  - Do not dryclean
+  The Pinnacle Home Goods **Vintage Yeah, I Smoke T-Shirt**
+  brings together classic backyard barbecue culture,
+  vintage-inspired artwork, and a healthy dose of
+  pitmaster humor.
+
+  Featuring a detailed offset smoker illustration and the
+  playful statement **"Yeah, I Smoke,"** this graphic tee
+  is a tribute to those who appreciate perfectly smoked
+  brisket, slow-cooked ribs, and weekends spent around
+  the grill.
+
+  The clean white colorway and contrasting black artwork
+  create a timeless, understated look that's easy to pair
+  with jeans, shorts, or your favorite grilling apron.
+
+  Designed for everyday comfort, its breathable fabric,
+  classic crew neckline, and retail fit make it an easy
+  choice for backyard gatherings and casual wear.
+
+  Whether you're tending the smoker, hosting a backyard
+  cookout, or casually reminding everyone about your
+  barbecue expertise, this shirt brings personality
+  to every occasion.
+
+  ### Product Highlights
+
+  - Signature "Yeah, I Smoke" front graphic
+  - Vintage-inspired offset smoker illustration
+  - Classic white colorway with contrasting black artwork
+  - Soft, breathable fabric
+  - Comfortable retail fit
+  - Classic ribbed crew neckline
+  - Side seams and shoulder tape for shape retention
+  - Tear-away neck label
+  - Available in sizes XS–2XL
+  - Perfect for grilling, smoking, cookouts, and casual wear
+  - Great gift for pitmasters, grill masters, dads, and
+    BBQ enthusiasts
+
+  ### Care Instructions
+
+  - Machine wash cold
+  - Use non-chlorine bleach as needed
+  - Tumble dry on low heat
+  - Iron or steam on medium heat
+  - Do not dry clean
+
+  Part of the Pinnacle Home Goods **Smoke Club Collection**,
+  celebrating backyard barbecue traditions, slow-cooked
+  perfection, and good times shared around the grill.
+
+  **Good Food. Good Smoke. Good Company.**
+
+  *Pinnacle Home Goods — Home Goods with Personality.*
 
 seo_description: >
   Honey-Do Hero patch Apron,

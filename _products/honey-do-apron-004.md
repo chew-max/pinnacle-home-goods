@@ -1,7 +1,7 @@
 ---
 layout: product
 
-title: 'The Smoke Club BBQ Logo Apron'
+title: 'The Smoke Club – BBQ Logo Apron'
 slug: honey-do-apron-004
 
 product_id: "HDA-004"
@@ -25,36 +25,71 @@ images:
   - /assets/images/products/honey-do-apron-004/black-front.jpg
   - /assets/images/products/honey-do-apron-004/blue-front.jpg
 
-
-
-
-
-
 short_description: >
-  For the professional amateur who somehow became
-  the household expert on everything.
+  Good food, good smoke, and good company. Featuring the
+  signature Smoke Club flame and smoke artwork, this BBQ
+  apron is made for backyard pitmasters, grill enthusiasts,
+  and masters of the low and slow lifestyle.
 
-description: >
-  Fire up the smoker, tie on your apron, and settle into the slow, satisfying rhythm of barbecue. Featuring a bold “The Smoke Club” design with a smoking-meat graphic, this bib apron speaks to pitmasters, backyard grillers, and anyone who takes smoke, seasoning, and low-and-slow cooking seriously. The durable cotton twill helps protect clothing through prep and cook time, while the generous coverage keeps you comfortable at the grill. A divided front pocket keeps thermometers, tongs, markers, or seasoning close at hand. Wear it through summer cookouts, weekend rib sessions, competition-day prep, and backyard gatherings where the smoke is part of the story.
+description: |
+  **Good Food. Good Smoke. Good Company.**
 
-  Product features
-  - Durable 9.4-ounce, 100% cotton twill construction
-  - Adjustable self-fabric neck strap with antique brass grommet
-  - Large divided front pocket for tools and accessories
-  - Dyed-to-match herringbone tape waist ties for a secure fit
-  - Generous 13-inch width by 32-inch length for ample coverage
+  Every great pitmaster deserves an official uniform.
 
-  Care instructions
-  - Clean with a dry cloth
+  The Pinnacle Home Goods **Smoke Club BBQ Logo Apron**
+  is designed for backyard barbecue enthusiasts, weekend
+  grill masters, and anyone who takes their smoked meats
+  seriously — even if they don't take themselves too seriously.
+
+  Featuring bold Smoke Club lettering, flowing smoke artwork,
+  a signature orange flame, and crossed grilling utensils,
+  this apron celebrates the traditions, camaraderie, and
+  unmistakable personality of backyard barbecue culture.
+
+  Crafted from durable cotton twill, this apron provides
+  practical coverage during food preparation and cooking.
+  The adjustable neck strap and waist ties offer a
+  customizable fit, while the divided front pocket keeps
+  grilling tools and cooking essentials within easy reach.
+
+  Whether you're smoking brisket, grilling burgers,
+  perfecting your ribs, or hosting the neighborhood
+  cookout, this apron lets everyone know who's in charge
+  of the grill.
+
+  ### Product Highlights
+
+  - Signature Smoke Club BBQ logo
+  - Vintage-inspired flame and smoke artwork
+  - Durable 100% cotton twill construction
+  - Adjustable neck strap with antique brass grommet
+  - Matching herringbone waist ties
+  - Large divided front storage pocket
+  - One size fits most
+  - Available in Rich Red, True Royal, White, and Deep Black
+  - Perfect for grilling, smoking, cooking, and cookouts
+  - Great gift for pitmasters, dads, grill masters, and
+    BBQ enthusiasts
+
+  ### Care Instructions
+
+  - Gently clean with a clean, dry cloth
   - Do not wash
   - Do not bleach
   - Do not tumble dry
   - Do not iron
-  - Do not dryclean
-  - Wipe the dust or any dirt off gently with a clean, dry cloth.
+  - Do not dry clean
+
+  Part of the Pinnacle Home Goods **Smoke Club Collection**,
+  celebrating backyard barbecue traditions, slow-cooked
+  perfection, and good times shared around the grill.
+
+  **Life Is Better Low & Slow.**
+
+  *Pinnacle Home Goods — Home Goods with Personality.*
 
 
 seo_description: >
-  Professional Amateur Ceramic Coffee Mug,
+  The Pinnacle Home Goods Smoke Club BBQ Logo Apron,
   available in multiple colors and sizes from Pinnacle Home Goods.
 ---

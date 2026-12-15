@@ -1,7 +1,7 @@
 ---
 layout: product
 
-title: 'The Smoke Club BBQ Logo T-Shirt'
+title: 'The Smoke Club – BBQ Logo T-Shirt'
 slug: backyard-beyond-apron-002
 
 product_id: "BYB-002"
@@ -22,32 +22,72 @@ images:
   - /assets/images/products/backyard-beyond-002/black-back.jpg
 
 
-
-
 short_description: >
-  For the professional amateur who somehow became
-  the household expert on everything.
+  Good food, good smoke, and good company. Featuring the
+  signature Smoke Club flame, flowing smoke artwork, and
+  vintage-inspired typography, this graphic tee is made
+  for backyard pitmasters and lovers of the low and slow
+  lifestyle.
 
-description: >
-  Smoke curls upward, the fire is glowing, and good food is bringing everyone closer. This Smoke Club T-Shirt carries the spirit of slow barbecue, backyard cookouts, and long conversations around the smoker. The understated front detail keeps it easygoing, while the bold back graphic announces your place in the club. Wear it while tending the pit, gathering with fellow barbecue fans, or serving up a plate that took all day to get right. Built with a classic fit, durable stitching, and a comfortable medium-weight fabric, it’s made for the rituals, recipes, and shared meals that make barbecue memorable.
+description: |
+  **Good Food. Good Smoke. Good Company.**
 
-  Product features
-  - 100% cotton solid colors; fiber content varies by color, with blended heather options
-  - Classic fit with medium-weight 6.1 oz/yd² fabric
-  - Tag-free neck label for a more comfortable feel
-  - Twill neck and shoulder tape helps prevent stretching
-  - Tubular knit construction without side seams reduces waste and improves the clean look
-  - Double-needle stitching throughout supports long-lasting wear
-  - Champion “C” logo on the left sleeve
+  Some people spend their weekends on the golf course.
+  Others spend them perfecting a brisket.
 
-  Care instructions
-  - Machine wash: cold (max 30C or 90F)
+  The Pinnacle Home Goods **Smoke Club BBQ Logo T-Shirt**
+  is made for backyard pitmasters, weekend grill warriors,
+  and barbecue enthusiasts who consider smoking meat more
+  than just a hobby — it's a lifestyle.
+
+  Featuring bold vintage-inspired Smoke Club lettering,
+  flowing smoke artwork, a signature orange flame, and
+  crossed grilling utensils, this graphic tee captures
+  the laid-back spirit of backyard barbecue culture.
+
+  The understated front graphic complements the bold
+  statement artwork on the back, while the classic black
+  colorway and contrasting cream and orange graphics
+  create a timeless, rugged aesthetic.
+
+  Whether you're firing up the grill, hosting a backyard
+  cookout, competing for neighborhood BBQ bragging rights,
+  or sharing good food with friends and family, this is
+  your unofficial Smoke Club uniform.
+
+  ### Product Highlights
+
+  - Signature Smoke Club front and back graphics
+  - Vintage-inspired typography and BBQ artwork
+  - Contrasting cream and orange graphics
+  - Classic black colorway
+  - 100% cotton construction
+  - Comfortable classic fit
+  - Reinforced double-needle stitching
+  - Tag-free neck label
+  - Champion "C" logo on the left sleeve
+  - Available in sizes S–2XL
+  - Perfect for grilling, smoking, cookouts, and casual wear
+  - Great gift for pitmasters, grill masters, dads, and
+    barbecue enthusiasts
+
+  ### Care Instructions
+
+  - Machine wash cold
   - Do not bleach
   - Do not tumble dry
-  - Iron, steam or dry: low heat
-  - Do not dryclean
+  - Iron on low heat
+  - Do not dry clean
+
+  Part of the Pinnacle Home Goods **Smoke Club Collection**,
+  celebrating backyard barbecue traditions, slow-cooked
+  perfection, and good times shared around the grill.
+
+  **Life Is Better Low & Slow.**
+
+  *Pinnacle Home Goods — Home Goods with Personality.*
 
 seo_description: >
-  Honey-Do Hero patch Apron,
+  The Smoke Club – BBQ Logo T-Shirt,
   available in multiple colors and sizes from Pinnacle Home Goods.
 ---
