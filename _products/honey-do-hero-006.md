@@ -36,15 +36,79 @@ images:
 
 
 short_description: >
-  For the professional amateur who somehow became
-  the household expert on everything.
+  Good food, cold drinks, questionable techniques,
+  and great times. A rugged, grayscale graphic tee
+  celebrating the self-appointed backyard grill
+  master and everyday barbecue superhero.
 
-description: >
-  The Honey-Do Hero Graphic Tee is made for weekend projects,
-  questionable expertise, and getting the job done one mission
-  at a time. Featuring our Professional Amateur design, it's
-  everyday gear for the Honey-Do Hero who may not have all the
-  answers-but is definitely going to figure it out.
+description: |
+  **Good Food. Cold Drinks. Questionable
+  Techniques. Great Times.**
+
+  Every backyard barbecue needs a hero
+  armed with a spatula, a little confidence,
+  and absolutely no shortage of opinions.
+
+  The Pinnacle Home Goods **Honey-Do Hero –
+  Grill Master Grayscale Graphic T-Shirt**
+  celebrates the backyard chef who proudly
+  takes command of the grill, regardless
+  of his culinary qualifications.
+
+  Featuring detailed, comic-inspired grayscale
+  artwork with selective color accents, this
+  design showcases our signature Honey-Do Hero
+  wearing a superhero cape, backward cap,
+  glasses, and a Grill Master apron while
+  standing confidently beside a smoking
+  barbecue grill.
+
+  The humorous grilling checklist captures
+  the four essentials of every legendary
+  cookout:
+
+  - Good Food
+  - Cold Drinks
+  - Questionable Techniques
+  - Great Times
+
+  With its rugged, vintage-inspired aesthetic
+  and relatable backyard humor, this graphic
+  tee is perfect for weekend barbecues,
+  family gatherings, grilling adventures,
+  and everyday casual wear.
+
+  Because being a grill master isn't
+  necessarily about perfection—it's about
+  confidence, good company, and making
+  memories around the grill.
+
+  ### Product Highlights
+
+  - Signature Honey-Do Hero comic-inspired artwork
+  - Grayscale illustration with selective color accents
+  - Humorous Grill Master checklist
+  - Rugged, vintage-inspired graphic aesthetic
+  - Classic crewneck T-shirt
+  - Versatile everyday casual style
+  - Available in eight colors
+  - Available in sizes XS through XL
+  - Perfect for grilling enthusiasts and backyard chefs
+  - Great gift for dads, husbands, and barbecue lovers
+  - Ideal for Father's Day, birthdays, and holidays
+
+  Part of the Pinnacle Home Goods **Honey-Do
+  Hero Collection**, celebrating everyday
+  ingenuity, questionable expertise,
+  backyard adventures, and the humor
+  behind getting things done.
+
+  **Master of the Grill.
+  Professional Amateur at Everything Else.**
+
+  **Same House. Different Mission.**
+
+  *Pinnacle Home Goods — Home Goods with Personality.*
 
 seo_description: >
   Shop the Honey-Do Hero Professional Amateur graphic tee,

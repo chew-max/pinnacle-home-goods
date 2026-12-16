@@ -35,15 +35,69 @@ images:
 
 
 short_description: >
-  For the professional amateur who somehow became
-  the household expert on everything.
+  Professional help? That's Plan B. A rugged,
+  grayscale graphic tee celebrating the determined
+  DIY handyman who tackles household repairs with
+  confidence, ingenuity, and a healthy dose of humor.
 
-description: >
-  The Honey-Do Hero Graphic Tee is made for weekend projects,
-  questionable expertise, and getting the job done one mission
-  at a time. Featuring our Professional Amateur design, it's
-  everyday gear for the Honey-Do Hero who may not have all the
-  answers-but is definitely going to figure it out.
+description: |
+  **Why Call a Professional When You've Got
+  Tools and Questionable Confidence?**
+
+  Some people call a plumber. Others see a
+  leaking pipe as their next heroic mission.
+
+  The Pinnacle Home Goods **Honey-Do Hero –
+  I'm Not Calling Someone for That Grayscale
+  Graphic T-Shirt** celebrates the determined
+  DIY enthusiast who refuses to let a household
+  repair get the best of him.
+
+  Featuring detailed, comic-inspired grayscale
+  artwork with selective color accents, this
+  design showcases our signature Honey-Do Hero
+  equipped with a superhero cape, tool belt,
+  and wrench as he tackles a leaking
+  plumbing system.
+
+  The bold statement, **"I'm Not Calling
+  Someone for That — DIY Division,"** perfectly
+  captures the stubborn determination,
+  resourcefulness, and questionable confidence
+  of the self-appointed household handyman.
+
+  Whether you're fixing a leak, tackling
+  weekend renovations, making another hardware
+  store run, or simply pretending everything
+  is under control, this graphic tee brings
+  personality and humor to your everyday
+  wardrobe.
+
+  ### Product Highlights
+
+  - Signature Honey-Do Hero comic-inspired artwork
+  - Grayscale illustration with selective color accents
+  - Humorous DIY Division statement
+  - Detailed handyman and plumbing-themed graphics
+  - Rugged, vintage-inspired aesthetic
+  - Classic crewneck T-shirt
+  - Available in seven colors
+  - Available in sizes XS through 4XL
+  - Perfect for DIY enthusiasts and weekend warriors
+  - Great gift for dads, husbands, and handymen
+  - Ideal for Father's Day, birthdays, and holidays
+
+  Part of the Pinnacle Home Goods **Honey-Do
+  Hero Collection**, celebrating everyday
+  ingenuity, questionable expertise, household
+  adventures, and the humor behind getting
+  things done.
+
+  **Professional Help? That's Plan B.**
+
+  **Same House. Different Mission.**
+
+  *Pinnacle Home Goods — Home Goods with Personality.*
 
 seo_description: >
   Shop the Honey-Do Hero Professional Amateur graphic tee,

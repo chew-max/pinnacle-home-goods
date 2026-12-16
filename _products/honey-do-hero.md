@@ -1,7 +1,7 @@
 ---
 layout: product
 
-title: 'Honey-Do Hero Graphic tee | "Professional Amateur" Design'
+title: 'Honey-Do Hero – Professional Amateur | Graphic T-Shirt'
 slug: honey-do-hero
 
 product_id: "HDH-001"
@@ -45,15 +45,70 @@ images:
 
 
 short_description: >
-  For the professional amateur who somehow became
-  the household expert on everything.
+  Professional confidence. Amateur credentials.
+  Heroic determination. A bold, full-color graphic
+  tee celebrating the self-appointed household
+  handyman who tackles every project with ingenuity,
+  humor, and questionable expertise.
 
-description: >
-  The Honey-Do Hero Graphic Tee is made for weekend projects,
-  questionable expertise, and getting the job done one mission
-  at a time. Featuring our Professional Amateur design, it's
-  everyday gear for the Honey-Do Hero who may not have all the
-  answers-but is definitely going to figure it out.
+description: |
+  **Professional Confidence. Amateur Credentials.
+  Heroic Determination.**
+
+  Every household has that one person who believes
+  there's no project too complicated, no repair too
+  intimidating, and no problem that another trip
+  to the hardware store can't solve.
+
+  The Pinnacle Home Goods **Honey-Do Hero –
+  Professional Amateur Graphic T-Shirt** celebrates
+  the self-appointed household handyman who proudly
+  takes on every challenge, regardless of experience.
+
+  Featuring vibrant, full-color comic-inspired artwork,
+  this design showcases our signature Honey-Do Hero
+  equipped with a red superhero cape, protective
+  goggles, power drill, fully loaded tool belt,
+  and an ambitious honey-do checklist.
+
+  The bold **"Professional Amateur — Home Repair
+  Division"** lettering, paired with the humorous
+  statement **"Licensed? No. Confident? Absolutely."**,
+  captures the determination, ingenuity, and
+  entertaining overconfidence behind every
+  DIY adventure.
+
+  Whether you're tackling home improvements,
+  assembling furniture, working in the garage,
+  or making another unexpected hardware store run,
+  this graphic tee brings humor, personality,
+  and superhero attitude to your everyday wardrobe.
+
+  ### Product Highlights
+
+  - Signature Honey-Do Hero comic-inspired artwork
+  - Vibrant, full-color vintage-inspired illustration
+  - Bold Professional Amateur lettering
+  - Home Repair Division theme
+  - Humorous household project checklist
+  - Detailed superhero and handyman graphics
+  - Classic crewneck T-shirt
+  - Available in nine colors
+  - Available in sizes S through XL
+  - Perfect for DIY enthusiasts and weekend warriors
+  - Great gift for dads, husbands, and handymen
+  - Ideal for Father's Day, birthdays, and holidays
+
+  Part of the Pinnacle Home Goods **Honey-Do Hero
+  Collection**, celebrating everyday ingenuity,
+  questionable expertise, household adventures,
+  and the humor behind getting things done.
+
+  **Professionally Confident. Proudly Amateur.**
+
+  **Same House. Different Mission.**
+
+  *Pinnacle Home Goods — Home Goods with Personality.*
 
 seo_description: >
   Shop the Honey-Do Hero Professional Amateur graphic tee,

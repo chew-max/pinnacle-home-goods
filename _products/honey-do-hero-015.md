@@ -1,7 +1,7 @@
 ---
 layout: product
 
-title: "Honey-Do Hero Graphic tee | \"Same House Different Mission\" Design"
+title: "Honey-Do Hero – Same House. Different Mission. | Graphic T-Shirt"
 slug: honey-do-hero-015
 
 product_id: "HDH-015"
@@ -39,15 +39,68 @@ images:
 
 
 short_description: >
-  For the professional amateur who somehow became
-  the household expert on everything.
+  Same house, different mission. A bold, full-color
+  graphic tee celebrating everyday household heroes,
+  endless honey-do lists, questionable expertise,
+  and the confidence to tackle any project.
 
-description: >
-  The Honey-Do Hero Graphic Tee is made for weekend projects,
-  questionable expertise, and getting the job done one mission
-  at a time. Featuring our Professional Amateur design, it's
-  everyday gear for the Honey-Do Hero who may not have all the
-  answers-but is definitely going to figure it out.
+description: |
+  **Same House. Different Mission. Always Ready
+  for the Next Challenge.**
+
+  Every household needs a hero. Armed with a power
+  drill, a never-ending honey-do list, and enough
+  confidence to tackle just about anything, the
+  Honey-Do Hero is always ready for action.
+
+  The Pinnacle Home Goods **Honey-Do Hero – Same
+  House. Different Mission. Graphic T-Shirt**
+  celebrates the professional amateur who somehow
+  became the household expert on everything.
+
+  Featuring vibrant, full-color comic-inspired
+  artwork, this design showcases our signature
+  household superhero equipped with a bold red
+  cape, tool belt, power drill, and a checklist
+  of everyday home improvement missions.
+
+  The humorous **"Licensed? No. Confident?
+  Absolutely."** slogan perfectly captures the
+  determination, optimism, and questionable
+  expertise behind every DIY adventure.
+
+  Whether you're tackling home repairs, building
+  something in the garage, making another hardware
+  store run, or simply pretending to know what
+  you're doing, this graphic tee brings humor
+  and personality to your everyday wardrobe.
+
+  ### Product Highlights
+
+  - Signature Honey-Do Hero comic-inspired artwork
+  - Vibrant full-color graphic design
+  - Iconic Same House. Different Mission. slogan
+  - Humorous household project checklist
+  - Superhero-inspired handyman illustration
+  - Classic crewneck T-shirt
+  - Versatile everyday casual style
+  - Available in nine colors
+  - Available in sizes S through XL
+  - Perfect for DIY enthusiasts and homeowners
+  - Great for handymen and weekend warriors
+  - Thoughtful gift for dads and husbands
+  - Ideal for Father's Day, birthdays, and holidays
+
+  Part of the Pinnacle Home Goods **Honey-Do Hero
+  Collection**, celebrating everyday ingenuity,
+  questionable expertise, household adventures,
+  and the humor behind getting things done.
+
+  **Licensed? No. Confident? Absolutely.**
+
+  **Same House. Different Mission.**
+
+  *Pinnacle Home Goods — Home Goods with Personality.*
 
 seo_description: >
   Shop the Honey-Do Hero Professional Amateur graphic tee,
