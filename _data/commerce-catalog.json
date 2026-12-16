@@ -21152,8 +21152,8 @@
   "HDHT-002": {
     "product_id": "HDHT-002",
     "name": "Honey-Do Hero Leather Patch Baseball Cap",
-    "price": 29.99,
-    "price_cents": 2999,
+    "price": 39.99,
+    "price_cents": 3999,
     "option_names": [
       "color",
       "secondaryColor",
@@ -21185,8 +21185,8 @@
     "variant_index": {
       "Black||White||Light Brown patch||Rectangle||One size": {
         "sku": "HDHT-002-BLACK-WHITE-LIGHT-BROWN-PATCH-RECTANGLE-ONE-SIZE",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 39.99,
+        "price_cents": 3999,
         "options": {
           "color": "Black",
           "secondaryColor": "White",
@@ -21198,8 +21198,8 @@
       },
       "Black||Natural||Light Brown patch||Rectangle||One size": {
         "sku": "HDHT-002-BLACK-NATURAL-LIGHT-BROWN-PATCH-RECTANGLE-ONE-SIZE",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 39.99,
+        "price_cents": 3999,
         "options": {
           "color": "Black",
           "secondaryColor": "Natural",
@@ -21211,8 +21211,8 @@
       },
       "Khaki||Black||Light Brown patch||Rectangle||One size": {
         "sku": "HDHT-002-KHAKI-BLACK-LIGHT-BROWN-PATCH-RECTANGLE-ONE-SIZE",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 39.99,
+        "price_cents": 3999,
         "options": {
           "color": "Khaki",
           "secondaryColor": "Black",
@@ -21224,8 +21224,8 @@
       },
       "Khaki||Dark Green||Light Brown patch||Rectangle||One size": {
         "sku": "HDHT-002-KHAKI-DARK-GREEN-LIGHT-BROWN-PATCH-RECTANGLE-ONE-SIZE",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 39.99,
+        "price_cents": 3999,
         "options": {
           "color": "Khaki",
           "secondaryColor": "Dark Green",
@@ -21239,8 +21239,8 @@
     "variants": [
       {
         "sku": "HDHT-002-BLACK-WHITE-LIGHT-BROWN-PATCH-RECTANGLE-ONE-SIZE",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 39.99,
+        "price_cents": 3999,
         "options": {
           "color": "Black",
           "secondaryColor": "White",
@@ -21252,8 +21252,8 @@
       },
       {
         "sku": "HDHT-002-BLACK-NATURAL-LIGHT-BROWN-PATCH-RECTANGLE-ONE-SIZE",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 39.99,
+        "price_cents": 3999,
         "options": {
           "color": "Black",
           "secondaryColor": "Natural",
@@ -21265,8 +21265,8 @@
       },
       {
         "sku": "HDHT-002-KHAKI-BLACK-LIGHT-BROWN-PATCH-RECTANGLE-ONE-SIZE",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 39.99,
+        "price_cents": 3999,
         "options": {
           "color": "Khaki",
           "secondaryColor": "Black",
@@ -21278,8 +21278,8 @@
       },
       {
         "sku": "HDHT-002-KHAKI-DARK-GREEN-LIGHT-BROWN-PATCH-RECTANGLE-ONE-SIZE",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 39.99,
+        "price_cents": 3999,
         "options": {
           "color": "Khaki",
           "secondaryColor": "Dark Green",
@@ -21294,8 +21294,8 @@
   "HDM-005": {
     "product_id": "HDM-005",
     "name": "Honey-Do Hero Mug 3 | Professional Amateur Ceramic Coffee Mug ",
-    "price": 19.99,
-    "price_cents": 1999,
+    "price": 24.99,
+    "price_cents": 2499,
     "option_names": [
       "size"
     ],
@@ -21308,8 +21308,8 @@
     "variant_index": {
       "11oz": {
         "sku": "HDM-005-11OZ",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 24.99,
+        "price_cents": 2499,
         "options": {
           "size": "11oz"
         },
@@ -21317,8 +21317,8 @@
       },
       "15oz": {
         "sku": "HDM-005-15OZ",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 24.99,
+        "price_cents": 2499,
         "options": {
           "size": "15oz"
         },
@@ -21328,8 +21328,8 @@
     "variants": [
       {
         "sku": "HDM-005-11OZ",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 24.99,
+        "price_cents": 2499,
         "options": {
           "size": "11oz"
         },
@@ -21337,8 +21337,8 @@
       },
       {
         "sku": "HDM-005-15OZ",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 24.99,
+        "price_cents": 2499,
         "options": {
           "size": "15oz"
         },
@@ -21349,8 +21349,8 @@
   "HDM-006": {
     "product_id": "HDM-006",
     "name": "Honey-Do Hero Mug 2 | Professional Amateur Ceramic Coffee Mug ",
-    "price": 19.99,
-    "price_cents": 1999,
+    "price": 24.99,
+    "price_cents": 2499,
     "option_names": [
       "size"
     ],
@@ -21363,8 +21363,8 @@
     "variant_index": {
       "11oz": {
         "sku": "HDM-006-11OZ",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 24.99,
+        "price_cents": 2499,
         "options": {
           "size": "11oz"
         },
@@ -21372,8 +21372,8 @@
       },
       "15oz": {
         "sku": "HDM-006-15OZ",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 24.99,
+        "price_cents": 2499,
         "options": {
           "size": "15oz"
         },
@@ -21383,8 +21383,8 @@
     "variants": [
       {
         "sku": "HDM-006-11OZ",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 24.99,
+        "price_cents": 2499,
         "options": {
           "size": "11oz"
         },
@@ -21392,8 +21392,8 @@
       },
       {
         "sku": "HDM-006-15OZ",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 24.99,
+        "price_cents": 2499,
         "options": {
           "size": "15oz"
         },
@@ -21404,8 +21404,8 @@
   "HDM-007": {
     "product_id": "HDM-007",
     "name": "Honey-Do Hero Mug | Professional Amateur Ceramic Coffee Mug ",
-    "price": 19.99,
-    "price_cents": 1999,
+    "price": 29.99,
+    "price_cents": 2999,
     "option_names": [
       "size"
     ],
@@ -21418,8 +21418,8 @@
     "variant_index": {
       "11oz": {
         "sku": "HDM-007-11OZ",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 29.99,
+        "price_cents": 2999,
         "options": {
           "size": "11oz"
         },
@@ -21427,8 +21427,8 @@
       },
       "15oz": {
         "sku": "HDM-007-15OZ",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 29.99,
+        "price_cents": 2999,
         "options": {
           "size": "15oz"
         },
@@ -21438,8 +21438,8 @@
     "variants": [
       {
         "sku": "HDM-007-11OZ",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 29.99,
+        "price_cents": 2999,
         "options": {
           "size": "11oz"
         },
@@ -21447,8 +21447,8 @@
       },
       {
         "sku": "HDM-007-15OZ",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 29.99,
+        "price_cents": 2999,
         "options": {
           "size": "15oz"
         },
@@ -21459,8 +21459,8 @@
   "HDM-008": {
     "product_id": "HDM-008",
     "name": "Honey-Do Hero Mug 2 | The Overthinker Checklist Ceramic Coffee Mug ",
-    "price": 19.99,
-    "price_cents": 1999,
+    "price": 24.99,
+    "price_cents": 2499,
     "option_names": [
       "size"
     ],
@@ -21473,8 +21473,8 @@
     "variant_index": {
       "11oz": {
         "sku": "HDM-008-11OZ",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 24.99,
+        "price_cents": 2499,
         "options": {
           "size": "11oz"
         },
@@ -21482,8 +21482,8 @@
       },
       "15oz": {
         "sku": "HDM-008-15OZ",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 24.99,
+        "price_cents": 2499,
         "options": {
           "size": "15oz"
         },
@@ -21493,8 +21493,8 @@
     "variants": [
       {
         "sku": "HDM-008-11OZ",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 24.99,
+        "price_cents": 2499,
         "options": {
           "size": "11oz"
         },
@@ -21502,8 +21502,8 @@
       },
       {
         "sku": "HDM-008-15OZ",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 24.99,
+        "price_cents": 2499,
         "options": {
           "size": "15oz"
         },
@@ -21514,8 +21514,8 @@
   "HDM-009": {
     "product_id": "HDM-009",
     "name": "Honey-Do Hero Mug | The Overthinker Checklist Ceramic Coffee Mug ",
-    "price": 19.99,
-    "price_cents": 1999,
+    "price": 24.99,
+    "price_cents": 2499,
     "option_names": [
       "size"
     ],
@@ -21528,8 +21528,8 @@
     "variant_index": {
       "11oz": {
         "sku": "HDM-009-11OZ",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 24.99,
+        "price_cents": 2499,
         "options": {
           "size": "11oz"
         },
@@ -21537,8 +21537,8 @@
       },
       "15oz": {
         "sku": "HDM-009-15OZ",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 24.99,
+        "price_cents": 2499,
         "options": {
           "size": "15oz"
         },
@@ -21548,8 +21548,8 @@
     "variants": [
       {
         "sku": "HDM-009-11OZ",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 24.99,
+        "price_cents": 2499,
         "options": {
           "size": "11oz"
         },
@@ -21557,8 +21557,8 @@
       },
       {
         "sku": "HDM-009-15OZ",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 24.99,
+        "price_cents": 2499,
         "options": {
           "size": "15oz"
         },
@@ -21569,8 +21569,8 @@
   "HDM-010": {
     "product_id": "HDM-010",
     "name": "The Honey-Do Hero Professional Amateur Mug 3 | It Should Only Take 20 Minutes",
-    "price": 19.99,
-    "price_cents": 1999,
+    "price": 24.99,
+    "price_cents": 2499,
     "option_names": [
       "size"
     ],
@@ -21583,8 +21583,8 @@
     "variant_index": {
       "11oz": {
         "sku": "HDM-010-11OZ",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 24.99,
+        "price_cents": 2499,
         "options": {
           "size": "11oz"
         },
@@ -21592,8 +21592,8 @@
       },
       "15oz": {
         "sku": "HDM-010-15OZ",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 24.99,
+        "price_cents": 2499,
         "options": {
           "size": "15oz"
         },
@@ -21603,8 +21603,8 @@
     "variants": [
       {
         "sku": "HDM-010-11OZ",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 24.99,
+        "price_cents": 2499,
         "options": {
           "size": "11oz"
         },
@@ -21612,8 +21612,8 @@
       },
       {
         "sku": "HDM-010-15OZ",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 24.99,
+        "price_cents": 2499,
         "options": {
           "size": "15oz"
         },
@@ -21750,8 +21750,8 @@
   "HDA-004": {
     "product_id": "HDA-004",
     "name": "The Smoke Club BBQ Logo Apron",
-    "price": 39.99,
-    "price_cents": 3999,
+    "price": 49.99,
+    "price_cents": 4999,
     "option_names": [
       "color",
       "size"
@@ -21770,8 +21770,8 @@
     "variant_index": {
       "Rich Red||OSFA": {
         "sku": "HDA-004-RICH-RED-OSFA",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Rich Red",
           "size": "OSFA"
@@ -21780,8 +21780,8 @@
       },
       "True Royal||OSFA": {
         "sku": "HDA-004-TRUE-ROYAL-OSFA",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "True Royal",
           "size": "OSFA"
@@ -21790,8 +21790,8 @@
       },
       "White||OSFA": {
         "sku": "HDA-004-WHITE-OSFA",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "White",
           "size": "OSFA"
@@ -21800,8 +21800,8 @@
       },
       "Deep Black||OSFA": {
         "sku": "HDA-004-DEEP-BLACK-OSFA",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Deep Black",
           "size": "OSFA"
@@ -21812,8 +21812,8 @@
     "variants": [
       {
         "sku": "HDA-004-RICH-RED-OSFA",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Rich Red",
           "size": "OSFA"
@@ -21822,8 +21822,8 @@
       },
       {
         "sku": "HDA-004-TRUE-ROYAL-OSFA",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "True Royal",
           "size": "OSFA"
@@ -21832,8 +21832,8 @@
       },
       {
         "sku": "HDA-004-WHITE-OSFA",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "White",
           "size": "OSFA"
@@ -21842,8 +21842,8 @@
       },
       {
         "sku": "HDA-004-DEEP-BLACK-OSFA",
-        "price": 39.99,
-        "price_cents": 3999,
+        "price": 49.99,
+        "price_cents": 4999,
         "options": {
           "color": "Deep Black",
           "size": "OSFA"
@@ -21855,8 +21855,8 @@
   "BYB-001": {
     "product_id": "BYB-001",
     "name": "Vintage “Yeah, I Smoke” T-Shirt",
-    "price": 19.99,
-    "price_cents": 1999,
+    "price": 29.99,
+    "price_cents": 2999,
     "option_names": [
       "color",
       "size"
@@ -21877,8 +21877,8 @@
     "variant_index": {
       "S||Solid White Blend": {
         "sku": "BYB-001-S-SOLID-WHITE-BLEND",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 29.99,
+        "price_cents": 2999,
         "options": {
           "color": "S",
           "size": "Solid White Blend"
@@ -21887,8 +21887,8 @@
       },
       "XL||Solid White Blend": {
         "sku": "BYB-001-XL-SOLID-WHITE-BLEND",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 29.99,
+        "price_cents": 2999,
         "options": {
           "color": "XL",
           "size": "Solid White Blend"
@@ -21897,8 +21897,8 @@
       },
       "L||Solid White Blend": {
         "sku": "BYB-001-L-SOLID-WHITE-BLEND",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 29.99,
+        "price_cents": 2999,
         "options": {
           "color": "L",
           "size": "Solid White Blend"
@@ -21907,8 +21907,8 @@
       },
       "M||Solid White Blend": {
         "sku": "BYB-001-M-SOLID-WHITE-BLEND",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 29.99,
+        "price_cents": 2999,
         "options": {
           "color": "M",
           "size": "Solid White Blend"
@@ -21917,8 +21917,8 @@
       },
       "XS||Solid White Blend": {
         "sku": "BYB-001-XS-SOLID-WHITE-BLEND",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 29.99,
+        "price_cents": 2999,
         "options": {
           "color": "XS",
           "size": "Solid White Blend"
@@ -21927,8 +21927,8 @@
       },
       "2XL||Solid White Blend": {
         "sku": "BYB-001-2XL-SOLID-WHITE-BLEND",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 29.99,
+        "price_cents": 2999,
         "options": {
           "color": "2XL",
           "size": "Solid White Blend"
@@ -21939,8 +21939,8 @@
     "variants": [
       {
         "sku": "BYB-001-S-SOLID-WHITE-BLEND",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 29.99,
+        "price_cents": 2999,
         "options": {
           "color": "S",
           "size": "Solid White Blend"
@@ -21949,8 +21949,8 @@
       },
       {
         "sku": "BYB-001-XL-SOLID-WHITE-BLEND",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 29.99,
+        "price_cents": 2999,
         "options": {
           "color": "XL",
           "size": "Solid White Blend"
@@ -21959,8 +21959,8 @@
       },
       {
         "sku": "BYB-001-L-SOLID-WHITE-BLEND",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 29.99,
+        "price_cents": 2999,
         "options": {
           "color": "L",
           "size": "Solid White Blend"
@@ -21969,8 +21969,8 @@
       },
       {
         "sku": "BYB-001-M-SOLID-WHITE-BLEND",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 29.99,
+        "price_cents": 2999,
         "options": {
           "color": "M",
           "size": "Solid White Blend"
@@ -21979,8 +21979,8 @@
       },
       {
         "sku": "BYB-001-XS-SOLID-WHITE-BLEND",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 29.99,
+        "price_cents": 2999,
         "options": {
           "color": "XS",
           "size": "Solid White Blend"
@@ -21989,8 +21989,8 @@
       },
       {
         "sku": "BYB-001-2XL-SOLID-WHITE-BLEND",
-        "price": 19.99,
-        "price_cents": 1999,
+        "price": 29.99,
+        "price_cents": 2999,
         "options": {
           "color": "2XL",
           "size": "Solid White Blend"
@@ -22002,8 +22002,8 @@
   "BYB-002": {
     "product_id": "BYB-002",
     "name": "The Smoke Club BBQ Logo T-Shirt",
-    "price": 29.99,
-    "price_cents": 2999,
+    "price": 39.99,
+    "price_cents": 3999,
     "option_names": [
       "color",
       "size"
@@ -22023,8 +22023,8 @@
     "variant_index": {
       "S||Black": {
         "sku": "BYB-002-S-BLACK",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 39.99,
+        "price_cents": 3999,
         "options": {
           "color": "S",
           "size": "Black"
@@ -22033,8 +22033,8 @@
       },
       "M||Black": {
         "sku": "BYB-002-M-BLACK",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 39.99,
+        "price_cents": 3999,
         "options": {
           "color": "M",
           "size": "Black"
@@ -22043,8 +22043,8 @@
       },
       "L||Black": {
         "sku": "BYB-002-L-BLACK",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 39.99,
+        "price_cents": 3999,
         "options": {
           "color": "L",
           "size": "Black"
@@ -22053,8 +22053,8 @@
       },
       "XL||Black": {
         "sku": "BYB-002-XL-BLACK",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 39.99,
+        "price_cents": 3999,
         "options": {
           "color": "XL",
           "size": "Black"
@@ -22063,8 +22063,8 @@
       },
       "2XL||Black": {
         "sku": "BYB-002-2XL-BLACK",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 39.99,
+        "price_cents": 3999,
         "options": {
           "color": "2XL",
           "size": "Black"
@@ -22075,8 +22075,8 @@
     "variants": [
       {
         "sku": "BYB-002-S-BLACK",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 39.99,
+        "price_cents": 3999,
         "options": {
           "color": "S",
           "size": "Black"
@@ -22085,8 +22085,8 @@
       },
       {
         "sku": "BYB-002-M-BLACK",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 39.99,
+        "price_cents": 3999,
         "options": {
           "color": "M",
           "size": "Black"
@@ -22095,8 +22095,8 @@
       },
       {
         "sku": "BYB-002-L-BLACK",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 39.99,
+        "price_cents": 3999,
         "options": {
           "color": "L",
           "size": "Black"
@@ -22105,8 +22105,8 @@
       },
       {
         "sku": "BYB-002-XL-BLACK",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 39.99,
+        "price_cents": 3999,
         "options": {
           "color": "XL",
           "size": "Black"
@@ -22115,8 +22115,8 @@
       },
       {
         "sku": "BYB-002-2XL-BLACK",
-        "price": 29.99,
-        "price_cents": 2999,
+        "price": 39.99,
+        "price_cents": 3999,
         "options": {
           "color": "2XL",
           "size": "Black"

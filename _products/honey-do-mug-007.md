@@ -1,7 +1,7 @@
 ---
 layout: product
 
-title: 'Honey-Do Hero Mug | Professional Amateur Ceramic Coffee Mug'
+title: 'Honey-Do Hero – The Overthinker Ceramic Coffee Mug'
 slug: honey-do-mug-007
 
 product_id: "HDM-007"

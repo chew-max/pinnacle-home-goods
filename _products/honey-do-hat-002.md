@@ -23,26 +23,74 @@ images:
   - /assets/images/products/honey-do-hat-002/khaki-black-front.webp
   - /assets/images/products/honey-do-hat-002/khaki-green-front.webp
 
-
-
-
 short_description: >
-  For the professional amateur who somehow became
-  the household expert on everything.
+  Professional amateur. Unofficial expert. Certified
+  Honey-Do Hero. A classic leather patch baseball cap
+  celebrating everyday DIY adventures, weekend projects,
+  and the humor behind getting things done.
 
-description: >
-  Built for the hands-on helper who knows how to get things done, this mid-profile baseball cap carries a warm, hardworking spirit. The embroidered-style “HONEY-DO HERO” patch gives it a playful nod to weekend projects, home repairs, and the satisfaction of checking one more task off the list. A structured five-panel shape and contrasting brim create a classic workwear look, while the adjustable snap closure makes it easy to wear from the garage to the backyard. It fits naturally into Saturday fix-it sessions, housewarmings, Father’s Day celebrations, and everyday life for the person everyone calls when something needs repairing.
+description: |
+  **Professional Amateur. Unofficial Expert.
+  Certified Honey-Do Hero.**
 
-  Product features
-  - 65% polyester / 35% cotton construction
-  - Structured five-panel, mid-profile design with a seamless front panel
-  - Vegan PU leather patch with a genuine-leather look and feel
-  - Adjustable premium plastic snap closure
-  - Matching fabric undervisor and sweatband with six sewn eyelets
+  Every household has that one person who somehow
+  became responsible for fixing everything.
+  Now there's a hat for the job.
 
-  Care instructions
-  - Use warm water and dish soap and clean spots off your hat. It's not necessary to soak the whole item. For hard to clean spots use a soft bristled brush.
+  The Pinnacle Home Goods **Honey-Do Hero Leather
+  Patch Baseball Cap** combines classic casual style
+  with rugged DIY personality.
 
+  Featuring a rectangular vegan leather patch with
+  bold Honey-Do Hero lettering, crossed tools, and
+  the signature "Professional Amateur" designation,
+  this cap celebrates everyday heroes who tackle
+  household projects with determination, ingenuity,
+  and questionable levels of confidence.
+
+  The vintage-inspired patch design gives this
+  baseball cap a timeless workshop aesthetic that
+  pairs effortlessly with jeans, workwear, and
+  casual weekend outfits.
+
+  Whether you're making another trip to the hardware
+  store, tackling backyard projects, working in the
+  garage, or enjoying a well-earned day off, this
+  cap is your unofficial uniform.
+
+  ### Product Highlights
+
+  - Signature Honey-Do Hero rectangular leather patch
+  - Premium vegan PU leather patch
+  - Vintage-inspired lettering and crossed tool graphics
+  - 65% polyester and 35% cotton construction
+  - Structured five-panel, mid-profile design
+  - Seamless front panel
+  - Adjustable plastic snapback closure
+  - Six sewn ventilation eyelets
+  - Matching fabric undervisor and sweatband
+  - Available in multiple color combinations
+  - One size with adjustable fit
+  - Perfect for DIY projects and everyday casual wear
+  - Great gift for dads, husbands, handymen,
+    homeowners, and DIY enthusiasts
+  - Ideal for Father's Day, birthdays, and holidays
+
+  ### Care Instructions
+
+  - Spot clean with warm water and mild dish soap
+  - Use a soft-bristled brush for stubborn spots
+  - Avoid fully soaking the cap
+
+  Part of the Pinnacle Home Goods **Honey-Do Hero
+  Collection**, celebrating everyday ingenuity,
+  household adventures, and the humor behind
+  getting things done.
+
+  **Same House. Different Mission.**
+
+  *Pinnacle Home Goods — Home Goods with Personality.*
+  
 seo_description: >
   Honey-Do Hero patch Snapback,
   available in multiple colors and sizes from Pinnacle Home Goods.
