@@ -1,7 +1,7 @@
 ---
 layout: product
 
-title: "The Honey-Do Hero T-shirt 2 | \"Hardware Hustle\" Design"
+title: "The Honey-Do Hero T-Shirt 2 - Hardware Hustle Design"
 slug: honey-do-hero-025
 
 product_id: "HDH-025"
@@ -38,17 +38,76 @@ images:
   - /assets/images/products/shared/black-back-1652fd809b05.webp
 
 
-
 short_description: >
-  For the professional amateur who somehow became
-  the household expert on everything.
+  One project. Three hardware store trips. Celebrate
+  the unpredictable adventures of home improvement
+  with the Honey-Do Hero Hardware Hustle graphic tee,
+  made for weekend warriors and professional amateurs.
 
-description: >
-  The Honey-Do Hero Graphic Tee is made for weekend projects,
-  questionable expertise, and getting the job done one mission
-  at a time. Featuring our Professional Amateur design, it's
-  everyday gear for the Honey-Do Hero who may not have all the
-  answers-but is definitely going to figure it out.
+description: |
+  **One Project. Three Hardware Store Trips.**
+
+  Because no home improvement project ever goes
+  exactly as planned.
+
+  The Pinnacle Home Goods **Honey-Do Hero Hardware
+  Hustle T-Shirt** celebrates the everyday DIY hero
+  who heads to the hardware store for one thing and
+  somehow comes home with two bags of supplies, a
+  new tool, and another reason to go back.
+
+  Featuring a bold, vintage comic book-inspired
+  illustration of a caped handyman carrying bags
+  of hardware essentials, this graphic tee captures
+  the hilarious reality of weekend repairs, home
+  improvement projects, and never-ending honey-do
+  lists.
+
+  Vibrant red and yellow lettering, detailed
+  superhero artwork, and the relatable phrase
+  "One Project. Three Hardware Store Trips" bring
+  humor and personality to everyday casual wear.
+
+  Whether you're fixing something around the house,
+  browsing the tool aisle, tackling backyard projects,
+  or pretending everything is going according to
+  plan, this tee is your unofficial uniform.
+
+  ### Product Highlights
+
+  - Original Honey-Do Hero Hardware Hustle graphic
+  - Vintage comic book-inspired superhero artwork
+  - Bold red and yellow graphic lettering
+  - Humorous hardware store and DIY theme
+  - Classic crewneck design
+  - Short-sleeve styling
+  - Available in multiple colors
+  - Available in sizes S through XL
+  - Perfect for weekend projects and casual wear
+  - Great gift for dads, husbands, handymen,
+    homeowners, and DIY enthusiasts
+  - Ideal for Father's Day, birthdays, and holidays
+
+  ### Available Colors
+
+  - Pepper
+  - Grey
+  - White
+  - Black
+  - Graphite
+  - Hemp
+  - Sage
+  - Paprika
+  - Sandstone
+
+  Part of the Pinnacle Home Goods **Honey-Do Hero
+  Collection**, celebrating everyday ingenuity,
+  questionable expertise, and the humor behind
+  getting things done.
+
+  **Same House. Different Mission.**
+
+  *Pinnacle Home Goods — Home Goods with Personality.*
 
 seo_description: >
   Shop the Honey-Do Hero Professional Amateur graphic tee,

@@ -1,7 +1,7 @@
 ---
 layout: product
 
-title: "The Honey-Do Hero T-Shirt | \"The Overthinker\" Gray Scale Design"
+title: "Honey-Do Hero T-Shirt – The Overthinker (Grayscale Edition)"
 slug: honey-do-hero-018
 
 product_id: "HDH-018"
@@ -36,15 +36,78 @@ images:
 
 
 short_description: >
-  For the professional amateur who somehow became
-  the household expert on everything.
+  Overprepared. Underqualified. Still getting it done.
+  The Honey-Do Hero Overthinker T-Shirt celebrates the
+  professional amateur who turns every simple household
+  repair into an extensive research mission.
 
-description: >
-  The Honey-Do Hero Graphic Tee is made for weekend projects,
-  questionable expertise, and getting the job done one mission
-  at a time. Featuring our Professional Amateur design, it's
-  everyday gear for the Honey-Do Hero who may not have all the
-  answers-but is definitely going to figure it out.
+description: |
+  **Overprepared. Underqualified. Still Getting It Done.**
+
+  Some people jump straight into a project. Others
+  watch five tutorials, read the entire instruction
+  manual, research every possible replacement part,
+  and still aren't completely sure where to start.
+
+  The Pinnacle Home Goods **Honey-Do Hero T-Shirt –
+  The Overthinker** celebrates the professional amateur
+  who turns even the simplest household repair into
+  an extensive research mission.
+
+  Featuring bold, full-color, vintage comic book-inspired
+  artwork, this graphic tee showcases our everyday
+  superhero sporting safety goggles, a signature red
+  cape, work boots, and a fully equipped tool belt.
+
+  Seated on his toolbox with coffee in hand, surrounded
+  by instruction manuals and power tools, he's prepared
+  for everything—except actually starting the project.
+
+  ### The Overthinker Checklist
+
+  - Watch video
+  - Read manual
+  - Research parts
+  - Question everything
+  - Still not sure...
+  - But let's go!
+
+  Whether you're tackling home improvements, planning
+  your next weekend project, or spending more time
+  researching than repairing, this shirt captures
+  the hilarious reality of DIY life.
+
+  ### Product Highlights
+
+  - Original Honey-Do Hero Overthinker artwork
+  - Vibrant, full-color comic book-inspired illustration
+  - Humorous DIY preparation checklist
+  - Classic crewneck and short-sleeve design
+  - Versatile everyday casual style
+  - Available in six colors
+  - Available in sizes S through 4XL
+  - Perfect for DIY enthusiasts and handymen
+  - Ideal for homeowners and weekend warriors
+  - Great gift for dads, husbands, and overthinkers
+  - Perfect for Father's Day, birthdays, and holidays
+
+  ### Available Colors
+
+  - Granite
+  - Ivory
+  - Blue Spruce
+  - Pepper
+  - White
+  - Paprika
+
+  Part of the Pinnacle Home Goods **Honey-Do Hero
+  Collection**, celebrating everyday ingenuity,
+  questionable expertise, excessive preparation,
+  and the humor behind getting things done.
+
+  **Same House. Different Mission.**
+
+  *Pinnacle Home Goods — Home Goods with Personality.*
 
 seo_description: >
   Shop the Honey-Do Hero Professional Amateur graphic tee,

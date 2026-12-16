@@ -1,7 +1,7 @@
 ---
 layout: product
 
-title: "The Honey-Do Hero T-shirt 2 | \"Hardware Hustle\" Design Gray Scale Design"
+title: "The Honey-Do Hero T-Shirt 2 – Hardware Hustle Grayscale Edition"
 slug: honey-do-hero-026
 
 product_id: "HDH-026"
