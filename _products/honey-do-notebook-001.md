@@ -33,10 +33,11 @@ short_description: >
   For the professional amateur who somehow became
   the household expert on everything.
 
-description: >
+description: |
   A bright hardcover notebook featuring a playful “Honey Do Hero” design with a proudly illustrated handyman tackling the never-ending list. It captures the good humor of being the person who fixes, builds, and gets things done—whether you’re jotting down weekend projects, sketching workshop ideas, or keeping track of household missions. The smooth, animal-friendly UltraHyde cover feels substantial in hand, while the cream-lined pages give every practical note a comfortable place to land. A matching elastic closure, ribbon marker, and expandable inner pocket keep your plans, lists, and loose notes together.
 
-  Product features
+  ### Product features
+
   - Durable, smooth UltraHyde hardcover with a luxurious, animal-friendly leather-like finish
   - 80 pages of lined, cream-colored paper for writing
   - Matching elastic closure and ribbon marker for secure, organized use

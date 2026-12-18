@@ -1,4 +1,4 @@
-﻿---
+---
 layout: product
 
 title: "The Honey-Do Hero Grill Master T-shirt"
@@ -40,7 +40,7 @@ short_description: >
   For the professional amateur who somehow became
   the household expert on everything.
 
-description: >
+description: |
   The Honey-Do Hero Graphic Tee is made for weekend projects,
   questionable expertise, and getting the job done one mission
   at a time. Featuring our Professional Amateur design, it's
