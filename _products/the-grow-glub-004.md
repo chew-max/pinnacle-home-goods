@@ -4,7 +4,7 @@ layout: product
 title: 'Rooted Botanical Ceramic Coffee Mug'
 slug: the-grow-club-004
 
-product_id: "TGCR-004"
+product_id: "TGC-004"
 
 
 featured: false
