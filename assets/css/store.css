@@ -3425,3 +3425,35 @@ body.cart-open {
   .site-footer__payments { padding: 24px 8px; }
   .site-footer__payments img { max-width: 100%; }
 }
+
+/* PHG Product Back Navigation */
+.product-page .product-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  margin: 0 0 24px;
+  color: #111111;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.product-back-link span {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+.product-page .product-back-link:hover {
+  color: #666666;
+}
+.product-back-link:focus-visible {
+  outline: 2px solid #666666;
+  outline-offset: 4px;
+}
+@media (max-width: 768px) {
+  .product-page .product-back-link {
+    margin-bottom: 16px;
+  }
+}
